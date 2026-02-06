@@ -1,1031 +1,610 @@
-# GunnercFit Workout Tracker. Content Promotion Pack.
-
----
-
-## 1. TikTok/Reels Scripts (5 scripts)
-
-### Script 1: "I built something"
-
-**HOOK:** "I built a free workout tracker because I got tired of writing sets in my Notes app like some kind of caveman."
-
-**BODY:**
-- Cut to desk. Show phone with Notes app open. Messy text. "Bench 185x5, 185x5, 185x5... what was next?"
-- Transition to showing GunnercFit app on phone. Clean interface. Logging a bench set in 3 seconds.
-- Show the PR board automatically updating.
-- Show progress chart climbing over weeks.
-- Cut back to Gunner. "No more forgetting what weight you used last week."
-
-**TEXT OVERLAYS:**
-- "I was 120 lbs"
-- "Couldn't track my lifts properly"
-- "So I built this"
-- "Free. No ads. For people actually trying to gain"
-
-**CTA:** "Link in bio. Free. Just your email."
-
-**DURATION:** 35 seconds
-
----
-
-### Script 2: "I tracked every workout for 90 days"
-
-**HOOK:** "I tracked every single workout for 90 days. Here's what happened to my lifts."
-
-**BODY:**
-- Show app dashboard. Highlight the chart view. Bench press progression line going up and to the right.
-- Zoom in on specific dates. "Week 1. Benching 185. Could barely get 5 reps."
-- Cut to week 8 on chart. "Week 8. Same weight. 8 reps. That's progress."
-- Show total volume jumped. Scroll through PR board. List of new maxes.
-- Show body transformation side by side. 120 to 135 lbs.
-- Cut to Gunner. "That chart made me want to keep going. I could actually see it working."
-
-**TEXT OVERLAYS:**
-- "Day 1: Bench 185x5"
-- "90 Days Later"
-- "Same weight. 8 reps"
-- "Volume went up 180%"
-- "This is why tracking matters"
-
-**CTA:** "Build your own tracker. Free. Same system I used."
-
-**DURATION:** 50 seconds
-
----
-
-### Script 3: "The app I use to track PRs"
-
-**HOOK:** "This is the app I use to track every rep so I actually see progress."
-
-**BODY:**
-- Screen recording of app opening. Home screen visible.
-- Tap into "New Workout" session.
-- Add exercise. Type "Bench Press." Select from list.
-- Log first set: 225 x 5 reps. Hit the "Log" button.
-- Instant feedback appears. "Nice. Up 5 from last week."
-- Log next set. Then the next.
-- Tap the PR board. Scroll through personal records.
-- Hit the progress chart. Show upward line.
-- Cut back to Gunner. "Takes 10 seconds per set. That's it."
-
-**TEXT OVERLAYS:**
-- "Step 1: Log the weight"
-- "Step 2: Log the reps"
-- "Your PR board updates instantly"
-- "See your actual progress"
-- "Free. Forever."
-
-**CTA:** "Get the tracker. Email link below."
-
-**DURATION:** 20 seconds
-
----
-
-### Script 4: "Why most skinny guys don't track"
-
-**HOOK:** "Most guys aren't getting bigger because they're not tracking. They think they're progressing. They're not."
-
-**BODY:**
-- Cut to Gunner at desk. "You go to the gym. You feel like you're working hard. But are you actually lifting more weight?"
-- Flip to showing a blank piece of paper. "You don't know. You didn't write it down."
-- Show Notes app mess again. "This isn't a system. This is chaos."
-- Cut to GunnercFit app. Clean. Organized. "A real system shows you exactly where you are and where you're going."
-- Show example progress chart. "Guys who track their lifts add 40 more pounds of muscle in 12 months. Guys who don't. They add nothing."
-- Back to Gunner. "You're either tracking your progress or you're just hoping. I chose tracking."
-
-**TEXT OVERLAYS:**
-- "Myth: You remember what you lifted"
-- "Reality: You don't"
-- "Myth: You're progressing"
-- "Reality: You're guessing"
-- "Track or stay stuck. Your choice."
-
-**CTA:** "Free workout tracker. Below. Prove it to yourself."
-
-**DURATION:** 40 seconds
-
----
-
-### Script 5: "Full push day logged in real time"
-
-**HOOK:** "Here's my push day. Filmed the entire thing. You're going to see every set and every log."
-
-**BODY:**
-- Gym footage. Warm-up on flat bench. Gunner at 155 lbs.
-- Set of 5 reps. Cut to phone screen. Opens tracker app between sets.
-- Log the set. "155x5." Done in 3 seconds.
-- Back to gym footage. Next exercise. Incline dumbbell press.
-- Sets of work. Good form visible. Then phone again. Log it.
-- This pattern repeats through: flat bench, incline press, dumbbell flyes, shoulder press.
-- Final shot of the completed workout logged in the app. Dashboard showing the volume.
-- Cut to Gunner post-workout. "That's the full day. Tracked in real time. No guessing. No forgetting."
-
-**TEXT OVERLAYS:**
-- "Warm up: 155x5"
-- "Working sets logged right after"
-- "Total volume: 12,450 lbs"
-- "I know exactly what I did today"
-- "This is why I built the tracker"
-
-**CTA:** "Track your workouts the same way. Free. Link in bio."
-
-**DURATION:** 75 seconds
-
----
-
-## 2. Instagram Captions (5 captions)
-
-### Caption 1: PR Board
-
-"I used to write my maxes on a piece of paper. It would get lost. Now the app tracks them automatically. Every new PR shows up instantly. You see the progress. And that feeling. That keeps you going back. Free tracker in my bio. #WorkoutTracking #GainMuscle #ProgressOverPerfection #Fitness #FitnessTech #SkinnyGuyFitness #NeverMissAWorkout #PRBoard"
-
----
-
-### Caption 2: From 120 to 135
-
-"Six months tracking every single set. I added 15 pounds of muscle. The only difference between month one and month six is data. I could see exactly what was working. No guessing. No fake progress. Just numbers. If you're not tracking you're leaving gains on the table. Free app. Link in bio. #TransformationJourney #MuscleGain #FitnessProgress #Hardgainer #WorkoutTracking #BeforeAndAfter #FitnessJourney #WeightGain"
-
----
-
-### Caption 3: Volume Matters
-
-"Your body doesn't care about your feelings in the gym. It responds to volume. Total reps. Total weight moved. That's it. I log every single set so I know my volume. Last month 112,000 lbs. This month 118,000 lbs. Clear progression. Clear growth. You can't improve what you don't measure. Track it. Link in bio. #VolumeTraining #FitnessScience #WorkoutData #ProgressTracking #GainMuscle #FitnessTracker #DataDriven #ResultsMatter"
-
----
-
-### Caption 4: The Notes App Era
-
-"Remember when I tracked workouts in my Notes app. Those were rough times. I'd forget what weight I used. I'd repeat the same weights. No idea if I was actually progressing. Switching to a real system changed everything. The app tracks it for you. Shows you the progress. You just show up and lift. Free. Built for people who actually want to gain. Link in bio. #FitnessApp #WorkoutTracker #GainMuscle #NeverMiss #SkinnyGuyWins #FitnessJourney #ProgressOverPerfection #FreeFitness"
-
----
-
-### Caption 5: One Number
-
-"I'm not counting macros. Not tracking water. Not logging my sleep. One number matters. Did I lift more weight than last time. That's the entire game. My app tracks it. Shows it on a chart. That's all you need to see if you're actually getting bigger and stronger. Everything else is noise. Free. No ads. No drama. Link in bio. #KeepItSimple #FitnessBasics #ProgressTracking #WorkoutTracker #SkinnyGuy #MuscleGain #FitnessTruth #GrowthMindset"
-
----
-
-## 3. Bio Link Text
-
-**LINK TITLE (under 40 characters):**
-"Free Workout Tracker"
-
-**DESCRIPTION (under 80 characters):**
-"Track lifts. See progress. Built for guys actually trying to gain muscle."
-
----
-
-## 4. Welcome Email
-
-**SUBJECT:** "Your tracker is ready. Plus one thing that changes everything."
-
----
-
-Hey.
-
-Stoked you grabbed the tracker. I built it because I was tired of losing data on workout days.
-
-Here's the real thing though. The app is free. Forever. No ads. No paywalls hiding features. I want you to actually use it and see that tracking works.
-
-**One thing that'll change your entire game:** Log your sets the same day. Not tomorrow. Same day. When you do that, you actually see your workout session. You know exactly what you did. That's when you start chasing real progress instead of just existing in the gym.
-
-Start with three workouts. See what the data looks like. Then you'll get why I built this.
-
-If you hit a wall later or want to level up your nutrition and programming, I've got paid stuff. But right now just use the tracker. That's all you need.
-
-Go log a workout.
-
-Gunner
-
----
-
-## 5. Content Calendar (2 weeks)
-
-### Week 1
-
-| Day | Platform | Pillar | Topic | Tracker CTA | Notes |
-|-----|----------|--------|-------|------------|-------|
-| **Day 1** | TikTok | Education (40%) | "Why tracking volume matters more than intensity" | Yes | Pull from Script 4 angle. Focus on the science. |
-| **Day 2** | Instagram | Lifestyle (25%) | Story of the Notes app era. Candid caption about chaos. | No | Repost carousel or Reel. Build relatability first. |
-| **Day 3** | TikTok | Education | "What happens when you compare Week 1 to Week 12" | Yes | Use Script 2 data. Show real before/after chart. |
-| **Day 4** | Instagram | Transformation (10%) | Transformation carousel. 120 to 135. Side-by-side. | Yes | Caption focuses on "data did this." |
-| **Day 5** | TikTok | Motivation (10%) | "The moment I realized I was actually getting bigger" | No | Personal story. Emotional. No hard sell. |
-| **Day 6** | Instagram | Entertainment (15%) | Gym fails. Lighthearted. Lifting mishap. Nothing mean. | No | Short video. Comment banter. Build community. |
-| **Day 7** | TikTok | Lifestyle | "Full push day." | Yes | Script 5. Raw gym footage. Unfiltered. |
-
-### Week 2
-
-| Day | Platform | Pillar | Topic | Tracker CTA | Notes |
-|-----|----------|--------|-------|------------|-------|
-| **Day 8** | Instagram | Education | "Here's why your gym buddy isn't getting bigger" | Yes | Myth bust. No tracking. No consistency. Angle: he guesses. |
-| **Day 9** | TikTok | Motivation | "If you tracked 100 workouts you'd be shocked" | Yes | Call to action: start the tracker. See 100 workouts from now. |
-| **Day 10** | Instagram | Lifestyle | Behind-the-scenes. Building the tracker. Desk footage. | No | Humanize Gunner. Show the work. Build trust. |
-| **Day 11** | TikTok | Education | "The PR board. How it actually works." | Yes | Screen walk-through. Script 3 version. Quick and punchy. |
-| **Day 12** | Instagram | Transformation | Progress photo. New weight added. Celebrate a small win. | Yes | Real progress. Real data. Short caption hyping the moment. |
-| **Day 13** | TikTok | Entertainment | "Gym humor: Things only lifters understand" | No | Relatable. Funny. Skinner guy perspective. Build audience. |
-| **Day 14** | Instagram | Education | "One metric that actually predicts muscle growth" | Yes | Volume. Show a chart. Explain the math simply. CTA to tracker. |
-
----
-
-## Content Pillars Breakdown
-
-**Education (40%):** How to track. Why tracking matters. What the data means. Volume. Progressive overload. The science of why skinny guys need data more than genetics.
-
-**Lifestyle (25%):** Day in the life. Gym footage. Real workouts. Behind-the-scenes building. Unfiltered gym content. The culture of actually showing up.
-
-**Entertainment (15%):** Gym humor. Relatable moments. Not mean. Just real. Memes. Funny observations. Things that make people smile and share.
-
-**Transformation (10%):** Before/after. Real results from tracking. Weight progression. Strength gains. The proof that the system works.
-
-**Motivation (10%):** Personal stories. Aha moments. Why Gunner built this. The feeling of progress. Short, powerful, emotional. No fluff.
-
----
-
-## Posting Notes
-
-- Post when your audience is actually awake. 6 PM to 9 PM on weekdays. 10 AM to 2 PM on weekends.
-- Respond to every comment in the first hour. This signals to the algorithm that it's a real conversation.
-- Repost your best-performing Reels to TikTok with the same caption. Cross-platform strategy.
-- Use the same hashtags on Instagram every time for brand consistency. Build a hashtag following.
-- Save your best analytics. Share them. "This post did 50k views because you wanted to know about tracking."
-- Test every other day if you're new. See what lands. Then double down on what works.
-- Never post just to post. Every piece has a job. It either educates, entertains, or sells the tracker. Sometimes all three.
-
----
-
-## Final Notes on Voice
-
-Gunner sounds like:
-- A 22 year old who actually gained 15 pounds of muscle and wants to help other skinny guys do the same.
-- Someone who uses the app every single day. Not a marketer who made it up.
-- Direct. Not condescending. "You're guessing" not "You might want to consider metrics."
-- Specific. "I added 15 pounds" not "significant gains." "225 x 5" not "heavy weight."
-- Real. "This is rough" not "challenging journey." "I was tired of the Notes app" not "I wanted to optimize my workflow."
-- Everything passes the test: Would Gunner actually say this out loud to a friend at the gym. If no. Delete it.
-
-This content pack assumes one thing. The tracker actually works. It does. So every piece sells it, but not by being salesy. Just by being honest about what it did and what it can do.
-
-# GunnercFit Workout Tracker — Product Strategy
-
-## What This Is
-
-A free, branded workout tracker web app that lives at a URL (like tracker.gunnercfit.com). Users open it on their phone at the gym, log workouts, track PRs, and see progress charts. All data saves locally on their device.
-
-## Where It Sits on the Product Ladder
-
-**Tier: Free Lead Magnet** — but way stickier than a PDF.
-
-A typical PDF lead magnet gets downloaded, maybe opened once, then forgotten. This tracker gets opened every time they go to the gym. That's 3-6 touchpoints per week with the GunnercFit brand vs. 1 touchpoint ever for a PDF.
-
-## How It Captures Emails
-
-The app has a landing page gate. Before using the tracker, they enter their email. The email submits to your email platform (Beehiiv, MailerLite, etc.) and they get instant access — no download, no waiting.
-
-## The Funnel
-
-```
-Content (TikTok / YouTube / IG)
-  → "Free workout tracker — link in bio"
-    → Landing page (email capture)
-      → Tracker app (repeated usage)
-        → Email sequence (nurture)
-          → Paid product (meal plans, programs, coaching)
-```
-
-The key insight: most lead magnets are one-and-done. This one creates an ongoing relationship because they KEEP using it.
-
-## Content That Drives Traffic to It
-
-These are video ideas that naturally lead to "by the way, I track all my workouts with this free tool":
-
-1. "I logged every workout for 90 days — here's what happened to my lifts"
-2. "How I went from 135 to 225 bench (with the actual workout data)"
-3. "The app I use to track PRs as a hardgainer" (screen recording walkthrough)
-4. "Why most skinny guys don't track their workouts (and why they should)"
-5. "My entire push day logged in real time" (film the workout, show the logging)
-
-Every single one of these ends with: "I built a free tracker for this — link in bio."
-
-## What It Leads To (Paid Products)
-
-Once someone is using the tracker and seeing their numbers, they naturally want:
-
-1. **"What program should I follow?"** → Sell the 12-week Hardgainer Program ($27-47)
-2. **"What should I eat to support these workouts?"** → Sell meal plans ($15-27)
-3. **"I'm stuck on my bench/squat/deadlift"** → Sell coaching ($297+)
-
-Future app feature: add a "Programs" tab inside the tracker that shows GunnercFit workout programs they can load directly into the app. Free users get the tracker, paid users get pre-built programs that auto-populate.
-
-## Competitive Advantage
-
-Every other fitness tracker is generic. This one is:
-- Built specifically for hardgainers (the exercise database, the tips, the brand voice)
-- Made by someone who IS a hardgainer (Gunner's credibility)
-- Free with no paywall or premium tier (builds trust and goodwill)
-- Connected to actual content they're already watching
-
-No other fitness creator in the hardgainer niche has a branded workout tracker as a lead magnet. This is a differentiator.
-
-## Launch Plan (Keep It Simple)
-
-**Week 1: Soft Launch**
-- Deploy to Vercel
-- Connect email capture
-- Send to existing email list: "I built something for you"
-- Post once on each platform with a screen recording walkthrough
-
-**Week 2-3: Content Push**
-- Film 3-5 pieces of content that naturally showcase the tracker
-- Include "free tracker — link in bio" CTA on every post
-- DM it to engaged followers who ask about workout tracking
-
-**Week 4+: Evergreen**
-- The tracker is always available, always free
-- Every content piece about workouts casually mentions it
-- Email sequence nurtures tracker users toward paid products
-
-## Metrics to Track
-
-- Email signups from tracker landing page
-- Tracker usage (if you add analytics later: daily/weekly active users)
-- Conversion from tracker user → email subscriber → paid product buyer
-- Content performance on videos that promote the tracker
-
-## Next Steps
-
-1. Deploy the app (5 minutes with Vercel)
-2. Connect your email platform (Beehiiv or MailerLite)
-3. Film 1 content piece showing the tracker in action
-4. Post it and put the link in bio
-5. Set up a 3-email welcome sequence for new tracker signups
-
-
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import {
   LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip,
-  ResponsiveContainer, BarChart, Bar, Area, AreaChart
+  ResponsiveContainer, BarChart, Bar, AreaChart, Area,
 } from "recharts";
 import {
   Dumbbell, History, TrendingUp, Trophy, BookOpen, Plus, Trash2,
-  Play, Square, Timer, Download, Upload, Search, X, Check,
-  Flame, ChevronRight, RotateCcw, Clock, Zap, Target, Award
+  Play, Timer, Download, Upload, Search, X, Check,
+  Flame, ChevronRight, Clock, Zap, Target, Award,
+  Mail, ArrowRight, Scale, ChevronDown, Copy,
+  RotateCcw, Calendar,
 } from "lucide-react";
 
-// ─── Exercise Database (Hardgainer-Focused) ───────────────────────────
+// ═══════════════════════════════════════════════════════════════════
+// CONFIG — Update these for your setup
+// ═══════════════════════════════════════════════════════════════════
+const CONFIG = {
+  emailFormAction: null,
+  instagram: "https://instagram.com/gunnercfit",
+  tiktok: "https://tiktok.com/@gunnercfit",
+  productLink: null,
+};
+
+// ═══════════════════════════════════════════════════════════════════
+// EXERCISE DATABASE — Hardgainer Focused
+// ═══════════════════════════════════════════════════════════════════
 const EXERCISES = [
   { id: "bench-press", name: "Bench Press", category: "Push", muscles: "Chest, Triceps, Shoulders", tips: "Retract scapula, slight arch. THE upper body mass builder." },
-  { id: "overhead-press", name: "Overhead Press", category: "Push", muscles: "Shoulders, Triceps", tips: "Brace core hard, press straight up. Builds boulder shoulders." },
-  { id: "incline-bench", name: "Incline Bench Press", category: "Push", muscles: "Upper Chest, Shoulders", tips: "30-45° angle. Builds the upper chest shelf that shows in a t-shirt." },
-  { id: "db-bench", name: "Dumbbell Bench Press", category: "Push", muscles: "Chest, Triceps", tips: "Greater ROM than barbell. Amazing for chest activation." },
-  { id: "dips", name: "Weighted Dips", category: "Push", muscles: "Chest, Triceps, Shoulders", tips: "Lean forward for chest emphasis. Add weight when bodyweight gets easy." },
-  { id: "close-grip-bench", name: "Close Grip Bench", category: "Push", muscles: "Triceps, Chest", tips: "Hands shoulder-width. Tricep mass builder for big arms." },
+  { id: "overhead-press", name: "Overhead Press", category: "Push", muscles: "Shoulders, Triceps", tips: "Brace core hard, press straight up. Boulder shoulders." },
+  { id: "incline-bench", name: "Incline Bench Press", category: "Push", muscles: "Upper Chest, Shoulders", tips: "30-45 angle. Builds the shelf that shows in a t-shirt." },
+  { id: "db-bench", name: "DB Bench Press", category: "Push", muscles: "Chest, Triceps", tips: "Greater ROM than barbell. Insane chest activation." },
+  { id: "dips", name: "Weighted Dips", category: "Push", muscles: "Chest, Triceps, Shoulders", tips: "Lean forward for chest. Add weight when bodyweight is easy." },
+  { id: "close-grip-bench", name: "Close Grip Bench", category: "Push", muscles: "Triceps, Chest", tips: "Hands shoulder-width. This is how you get big arms." },
   { id: "lateral-raises", name: "Lateral Raises", category: "Push", muscles: "Side Delts", tips: "Light weight, high reps, slight lean. Builds width." },
-  { id: "db-shoulder-press", name: "DB Shoulder Press", category: "Push", muscles: "Shoulders, Triceps", tips: "Seated or standing. Full range of motion." },
-  { id: "deadlift", name: "Deadlift", category: "Pull", muscles: "Back, Hamstrings, Glutes, Traps", tips: "The king of mass builders. Brace hard, hinge at hips. Eat big, pull big." },
-  { id: "barbell-row", name: "Barbell Row", category: "Pull", muscles: "Back, Biceps, Rear Delts", tips: "45° torso. Pull to lower chest. Builds back thickness." },
-  { id: "pull-ups", name: "Pull-Ups / Weighted", category: "Pull", muscles: "Lats, Biceps, Forearms", tips: "Add weight when you hit 10+. Best lat builder period." },
-  { id: "chin-ups", name: "Chin-Ups / Weighted", category: "Pull", muscles: "Lats, Biceps", tips: "Underhand grip. Hits biceps AND back. Hardgainer's best friend." },
-  { id: "cable-rows", name: "Seated Cable Row", category: "Pull", muscles: "Back, Biceps", tips: "Squeeze at contraction. Slow negatives. Feel the back work." },
-  { id: "face-pulls", name: "Face Pulls", category: "Pull", muscles: "Rear Delts, Rotator Cuff", tips: "Non-negotiable for shoulder health and posture. Do these every session." },
-  { id: "barbell-curl", name: "Barbell Curl", category: "Pull", muscles: "Biceps", tips: "Strict form > heavy weight. No swinging. Feel every rep." },
-  { id: "hammer-curl", name: "Hammer Curl", category: "Pull", muscles: "Biceps, Brachialis, Forearms", tips: "Builds arm thickness. Neutral grip targets the brachialis." },
+  { id: "db-shoulder-press", name: "DB Shoulder Press", category: "Push", muscles: "Shoulders, Triceps", tips: "Seated or standing. Full ROM." },
+  { id: "skull-crushers", name: "Skull Crushers", category: "Push", muscles: "Triceps", tips: "EZ bar or dumbbells. Slow negative, full extension." },
+  { id: "deadlift", name: "Deadlift", category: "Pull", muscles: "Back, Hamstrings, Glutes, Traps", tips: "The king. Brace hard, hinge at hips. Eat big, pull big." },
+  { id: "barbell-row", name: "Barbell Row", category: "Pull", muscles: "Back, Biceps, Rear Delts", tips: "45 degree torso. Pull to lower chest. Back thickness." },
+  { id: "pull-ups", name: "Pull-Ups / Weighted", category: "Pull", muscles: "Lats, Biceps, Forearms", tips: "Add weight when you hit 10+. Best lat builder. Period." },
+  { id: "chin-ups", name: "Chin-Ups / Weighted", category: "Pull", muscles: "Lats, Biceps", tips: "Underhand grip. Hits biceps AND back. Your new best friend." },
+  { id: "cable-rows", name: "Seated Cable Row", category: "Pull", muscles: "Back, Biceps", tips: "Squeeze at contraction. Slow negatives. Feel the back." },
+  { id: "face-pulls", name: "Face Pulls", category: "Pull", muscles: "Rear Delts, Rotator Cuff", tips: "Non-negotiable. Do these every single session." },
+  { id: "barbell-curl", name: "Barbell Curl", category: "Pull", muscles: "Biceps", tips: "Strict form > heavy weight. No swinging." },
+  { id: "hammer-curl", name: "Hammer Curl", category: "Pull", muscles: "Biceps, Brachialis, Forearms", tips: "Builds arm thickness. Hit the brachialis." },
   { id: "db-row", name: "Dumbbell Row", category: "Pull", muscles: "Back, Biceps", tips: "Big stretch at bottom, hard squeeze at top. Go heavy." },
-  { id: "lat-pulldown", name: "Lat Pulldown", category: "Pull", muscles: "Lats, Biceps", tips: "Pull to upper chest. Great for building pull-up strength." },
-  { id: "squat", name: "Barbell Squat", category: "Legs", muscles: "Quads, Glutes, Core", tips: "The foundation of every program. Parallel or below. This builds EVERYTHING." },
-  { id: "front-squat", name: "Front Squat", category: "Legs", muscles: "Quads, Core", tips: "More quad-dominant. Keeps torso upright. Brutal but effective." },
-  { id: "rdl", name: "Romanian Deadlift", category: "Legs", muscles: "Hamstrings, Glutes, Lower Back", tips: "Feel the stretch in hamstrings. Don't round your back." },
-  { id: "leg-press", name: "Leg Press", category: "Legs", muscles: "Quads, Glutes", tips: "Load it up. Great for volume without spinal fatigue." },
-  { id: "bulgarian-split", name: "Bulgarian Split Squat", category: "Legs", muscles: "Quads, Glutes", tips: "Fixes imbalances. If you're not doing these, start now." },
-  { id: "leg-curl", name: "Leg Curl", category: "Legs", muscles: "Hamstrings", tips: "Squeeze at top, slow negative. Don't neglect hamstrings." },
-  { id: "calf-raises", name: "Calf Raises", category: "Legs", muscles: "Calves", tips: "Full stretch at bottom, pause at top. 15-20 rep range." },
-  { id: "hip-thrust", name: "Hip Thrust", category: "Legs", muscles: "Glutes, Hamstrings", tips: "Pause at top. Best glute isolation movement." },
-  { id: "hanging-leg-raise", name: "Hanging Leg Raise", category: "Core", muscles: "Abs, Hip Flexors", tips: "No swinging. Control the movement. Feel every rep." },
-  { id: "cable-crunch", name: "Cable Crunch", category: "Core", muscles: "Abs", tips: "Progressive overload your abs. They're a muscle — train them heavy." },
-  { id: "ab-wheel", name: "Ab Wheel Rollout", category: "Core", muscles: "Abs, Serratus, Core", tips: "Start from knees. Progress to standing over months." },
-  { id: "plank", name: "Weighted Plank", category: "Core", muscles: "Core, Shoulders", tips: "Add a plate on your back. Squeeze everything tight." },
+  { id: "lat-pulldown", name: "Lat Pulldown", category: "Pull", muscles: "Lats, Biceps", tips: "Pull to upper chest. Builds pull-up strength." },
+  { id: "shrugs", name: "Barbell Shrugs", category: "Pull", muscles: "Traps", tips: "Heavy. Squeeze at top. Builds the yoke." },
+  { id: "squat", name: "Barbell Squat", category: "Legs", muscles: "Quads, Glutes, Core", tips: "The foundation. Parallel or below. Builds EVERYTHING." },
+  { id: "front-squat", name: "Front Squat", category: "Legs", muscles: "Quads, Core", tips: "More quad dominant. Keeps torso upright. Brutal." },
+  { id: "rdl", name: "Romanian Deadlift", category: "Legs", muscles: "Hamstrings, Glutes, Lower Back", tips: "Feel the hamstring stretch. Don't round your back." },
+  { id: "leg-press", name: "Leg Press", category: "Legs", muscles: "Quads, Glutes", tips: "Load it up. Volume without spinal fatigue." },
+  { id: "bulgarian-split", name: "Bulgarian Split Squat", category: "Legs", muscles: "Quads, Glutes", tips: "Fixes imbalances. Start doing these. Now." },
+  { id: "leg-curl", name: "Leg Curl", category: "Legs", muscles: "Hamstrings", tips: "Squeeze at top, slow negative. Don't skip hamstrings." },
+  { id: "calf-raises", name: "Calf Raises", category: "Legs", muscles: "Calves", tips: "Full stretch, pause at top. 15-20 rep range." },
+  { id: "hip-thrust", name: "Hip Thrust", category: "Legs", muscles: "Glutes, Hamstrings", tips: "Pause at top. Best glute isolation." },
+  { id: "leg-extension", name: "Leg Extension", category: "Legs", muscles: "Quads", tips: "Squeeze at top. Great burnout finisher." },
+  { id: "hanging-leg-raise", name: "Hanging Leg Raise", category: "Core", muscles: "Abs, Hip Flexors", tips: "No swinging. Control it. Feel every rep." },
+  { id: "cable-crunch", name: "Cable Crunch", category: "Core", muscles: "Abs", tips: "Your abs are a muscle. Train them heavy." },
+  { id: "ab-wheel", name: "Ab Wheel Rollout", category: "Core", muscles: "Abs, Serratus, Core", tips: "Start from knees. Standing takes months." },
+  { id: "plank", name: "Weighted Plank", category: "Core", muscles: "Core, Shoulders", tips: "Plate on your back. Squeeze everything." },
+  { id: "pallof-press", name: "Pallof Press", category: "Core", muscles: "Core, Obliques", tips: "Anti-rotation. Builds real core stability." },
+];
+
+// ═══════════════════════════════════════════════════════════════════
+// WORKOUT TEMPLATES — Programs I'd give my 120 lb self
+// ═══════════════════════════════════════════════════════════════════
+const TEMPLATES = [
+  {
+    id: "ppl", name: "Push / Pull / Legs", desc: "The classic 3-day split. What I ran going from 120 to 160.", tag: "Intermediate",
+    days: [
+      { name: "Push Day", exercises: [{ id: "bench-press", sets: 3, reps: "6-8" }, { id: "overhead-press", sets: 3, reps: "6-8" }, { id: "incline-bench", sets: 3, reps: "8-10" }, { id: "lateral-raises", sets: 3, reps: "12-15" }, { id: "close-grip-bench", sets: 3, reps: "8-10" }] },
+      { name: "Pull Day", exercises: [{ id: "deadlift", sets: 3, reps: "3-5" }, { id: "barbell-row", sets: 3, reps: "6-8" }, { id: "pull-ups", sets: 3, reps: "6-10" }, { id: "face-pulls", sets: 3, reps: "15-20" }, { id: "barbell-curl", sets: 3, reps: "8-10" }] },
+      { name: "Leg Day", exercises: [{ id: "squat", sets: 4, reps: "5-8" }, { id: "rdl", sets: 3, reps: "8-10" }, { id: "leg-press", sets: 3, reps: "10-12" }, { id: "leg-curl", sets: 3, reps: "10-12" }, { id: "calf-raises", sets: 4, reps: "15-20" }] },
+    ],
+  },
+  {
+    id: "ul", name: "Upper / Lower", desc: "4 days a week. More frequency per muscle. Great for putting on size fast.", tag: "Intermediate",
+    days: [
+      { name: "Upper A", exercises: [{ id: "bench-press", sets: 4, reps: "5-8" }, { id: "barbell-row", sets: 4, reps: "6-8" }, { id: "overhead-press", sets: 3, reps: "8-10" }, { id: "chin-ups", sets: 3, reps: "6-10" }, { id: "lateral-raises", sets: 3, reps: "12-15" }] },
+      { name: "Lower A", exercises: [{ id: "squat", sets: 4, reps: "5-8" }, { id: "rdl", sets: 3, reps: "8-10" }, { id: "leg-press", sets: 3, reps: "10-12" }, { id: "leg-curl", sets: 3, reps: "10-12" }, { id: "calf-raises", sets: 4, reps: "15-20" }] },
+      { name: "Upper B", exercises: [{ id: "incline-bench", sets: 4, reps: "8-10" }, { id: "db-row", sets: 4, reps: "8-10" }, { id: "db-shoulder-press", sets: 3, reps: "8-10" }, { id: "face-pulls", sets: 3, reps: "15-20" }, { id: "hammer-curl", sets: 3, reps: "10-12" }] },
+      { name: "Lower B", exercises: [{ id: "front-squat", sets: 3, reps: "6-8" }, { id: "hip-thrust", sets: 3, reps: "8-10" }, { id: "bulgarian-split", sets: 3, reps: "8-10" }, { id: "leg-extension", sets: 3, reps: "12-15" }, { id: "calf-raises", sets: 4, reps: "15-20" }] },
+    ],
+  },
+  {
+    id: "fb", name: "Full Body 3x", desc: "3 days a week. Perfect if you're just starting. Compounds only.", tag: "Beginner",
+    days: [
+      { name: "Day A", exercises: [{ id: "squat", sets: 3, reps: "5-8" }, { id: "bench-press", sets: 3, reps: "6-8" }, { id: "barbell-row", sets: 3, reps: "6-8" }, { id: "face-pulls", sets: 2, reps: "15-20" }] },
+      { name: "Day B", exercises: [{ id: "deadlift", sets: 3, reps: "3-5" }, { id: "overhead-press", sets: 3, reps: "6-8" }, { id: "chin-ups", sets: 3, reps: "6-10" }, { id: "lateral-raises", sets: 2, reps: "12-15" }] },
+      { name: "Day C", exercises: [{ id: "front-squat", sets: 3, reps: "6-8" }, { id: "incline-bench", sets: 3, reps: "8-10" }, { id: "cable-rows", sets: 3, reps: "8-10" }, { id: "hammer-curl", sets: 2, reps: "10-12" }] },
+    ],
+  },
 ];
 
 const CATEGORIES = ["All", "Push", "Pull", "Legs", "Core"];
 const REST_PRESETS = [60, 90, 120, 180];
 
-// ─── Helpers ──────────────────────────────────────────────────────────
+// ═══════════════════════════════════════════════════════════════════
+// HELPERS
+// ═══════════════════════════════════════════════════════════════════
 const calc1RM = (w, r) => (r <= 0 || w <= 0) ? 0 : r === 1 ? w : Math.round(w * (1 + r / 30));
-
 const fmtDate = (iso) => new Date(iso).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
 const fmtTime = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 const fmtDuration = (m) => m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${m % 60}m`;
+const save = (key, val) => { try { localStorage.setItem(`gcf_${key}`, JSON.stringify(val)); } catch {} };
+const load = (key, fb) => { try { const v = localStorage.getItem(`gcf_${key}`); return v ? JSON.parse(v) : fb; } catch { return fb; } };
 
-const SAMPLE_WORKOUTS = [
-  {
-    id: 1, date: new Date(Date.now() - 86400000 * 14).toISOString(), name: "Push Day", duration: 52,
-    exercises: [
-      { exerciseId: "bench-press", exerciseName: "Bench Press", sets: [{ weight: 135, reps: 8, done: true }, { weight: 155, reps: 6, done: true }, { weight: 155, reps: 5, done: true }] },
-      { exerciseId: "overhead-press", exerciseName: "Overhead Press", sets: [{ weight: 95, reps: 8, done: true }, { weight: 95, reps: 7, done: true }] },
-      { exerciseId: "dips", exerciseName: "Weighted Dips", sets: [{ weight: 25, reps: 10, done: true }, { weight: 25, reps: 8, done: true }] },
-    ],
-  },
-  {
-    id: 2, date: new Date(Date.now() - 86400000 * 12).toISOString(), name: "Pull Day", duration: 48,
-    exercises: [
-      { exerciseId: "deadlift", exerciseName: "Deadlift", sets: [{ weight: 225, reps: 5, done: true }, { weight: 245, reps: 3, done: true }, { weight: 265, reps: 1, done: true }] },
-      { exerciseId: "barbell-row", exerciseName: "Barbell Row", sets: [{ weight: 135, reps: 8, done: true }, { weight: 155, reps: 6, done: true }] },
-      { exerciseId: "pull-ups", exerciseName: "Pull-Ups / Weighted", sets: [{ weight: 0, reps: 10, done: true }, { weight: 10, reps: 8, done: true }] },
-    ],
-  },
-  {
-    id: 3, date: new Date(Date.now() - 86400000 * 10).toISOString(), name: "Leg Day", duration: 55,
-    exercises: [
-      { exerciseId: "squat", exerciseName: "Barbell Squat", sets: [{ weight: 185, reps: 8, done: true }, { weight: 205, reps: 5, done: true }, { weight: 225, reps: 3, done: true }] },
-      { exerciseId: "rdl", exerciseName: "Romanian Deadlift", sets: [{ weight: 155, reps: 10, done: true }, { weight: 175, reps: 8, done: true }] },
-      { exerciseId: "leg-press", exerciseName: "Leg Press", sets: [{ weight: 270, reps: 12, done: true }, { weight: 360, reps: 10, done: true }] },
-    ],
-  },
-  {
-    id: 4, date: new Date(Date.now() - 86400000 * 7).toISOString(), name: "Push Day", duration: 58,
-    exercises: [
-      { exerciseId: "bench-press", exerciseName: "Bench Press", sets: [{ weight: 145, reps: 8, done: true }, { weight: 160, reps: 5, done: true }, { weight: 165, reps: 4, done: true }] },
-      { exerciseId: "overhead-press", exerciseName: "Overhead Press", sets: [{ weight: 100, reps: 7, done: true }, { weight: 100, reps: 6, done: true }] },
-      { exerciseId: "incline-bench", exerciseName: "Incline Bench Press", sets: [{ weight: 115, reps: 8, done: true }, { weight: 125, reps: 6, done: true }] },
-    ],
-  },
-  {
-    id: 5, date: new Date(Date.now() - 86400000 * 5).toISOString(), name: "Pull Day", duration: 50,
-    exercises: [
-      { exerciseId: "deadlift", exerciseName: "Deadlift", sets: [{ weight: 235, reps: 5, done: true }, { weight: 255, reps: 3, done: true }, { weight: 275, reps: 1, done: true }] },
-      { exerciseId: "barbell-row", exerciseName: "Barbell Row", sets: [{ weight: 145, reps: 8, done: true }, { weight: 160, reps: 5, done: true }] },
-      { exerciseId: "chin-ups", exerciseName: "Chin-Ups / Weighted", sets: [{ weight: 10, reps: 8, done: true }, { weight: 15, reps: 6, done: true }] },
-    ],
-  },
-  {
-    id: 6, date: new Date(Date.now() - 86400000 * 3).toISOString(), name: "Leg Day", duration: 60,
-    exercises: [
-      { exerciseId: "squat", exerciseName: "Barbell Squat", sets: [{ weight: 195, reps: 8, done: true }, { weight: 215, reps: 5, done: true }, { weight: 235, reps: 2, done: true }] },
-      { exerciseId: "rdl", exerciseName: "Romanian Deadlift", sets: [{ weight: 165, reps: 10, done: true }, { weight: 185, reps: 8, done: true }] },
-      { exerciseId: "bulgarian-split", exerciseName: "Bulgarian Split Squat", sets: [{ weight: 40, reps: 10, done: true }, { weight: 50, reps: 8, done: true }] },
-    ],
-  },
-  {
-    id: 7, date: new Date(Date.now() - 86400000 * 1).toISOString(), name: "Push Day", duration: 62,
-    exercises: [
-      { exerciseId: "bench-press", exerciseName: "Bench Press", sets: [{ weight: 150, reps: 8, done: true }, { weight: 165, reps: 5, done: true }, { weight: 170, reps: 3, done: true }] },
-      { exerciseId: "overhead-press", exerciseName: "Overhead Press", sets: [{ weight: 105, reps: 6, done: true }, { weight: 105, reps: 6, done: true }] },
-      { exerciseId: "dips", exerciseName: "Weighted Dips", sets: [{ weight: 35, reps: 10, done: true }, { weight: 45, reps: 7, done: true }] },
-    ],
-  },
-];
+// ═══════════════════════════════════════════════════════════════════
+// CONFETTI + PR CELEBRATION
+// ═══════════════════════════════════════════════════════════════════
+function Confetti() {
+  const particles = useMemo(() => Array.from({ length: 40 }, (_, i) => ({
+    left: Math.random() * 100, delay: Math.random() * 0.5, dur: 1.5 + Math.random(),
+    color: ["#f97316", "#fbbf24", "#4ade80", "#60a5fa", "#f472b6", "#a78bfa"][i % 6],
+    size: 4 + Math.random() * 6,
+  })), []);
+  return (
+    <div style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 100, overflow: "hidden" }}>
+      {particles.map((p, i) => (
+        <div key={i} style={{ position: "absolute", left: `${p.left}%`, top: -10, width: p.size, height: p.size, borderRadius: p.size > 7 ? 0 : "50%",
+          background: p.color, animation: `gcf-fall ${p.dur}s ${p.delay}s ease-in forwards` }} />
+      ))}
+      <style>{`@keyframes gcf-fall { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }`}</style>
+    </div>
+  );
+}
 
-// ─── Main Component ───────────────────────────────────────────────────
-export default function GunnercFitWorkoutLogger() {
+function PRCelebration({ prs, onClose }) {
+  useEffect(() => { const t = setTimeout(onClose, 3500); return () => clearTimeout(t); }, [onClose]);
+  return (
+    <>
+      <Confetti />
+      <div style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.85)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 99, animation: "gcf-fade 0.3s" }} onClick={onClose}>
+        <div style={{ textAlign: "center", padding: 32, animation: "gcf-scale 0.3s" }}>
+          <div style={{ fontSize: 48, marginBottom: 8 }}>&#127942;</div>
+          <div style={{ fontSize: 24, fontWeight: 800, color: "#fbbf24", marginBottom: 8 }}>NEW PR</div>
+          {prs.map((pr, i) => (
+            <div key={i} style={{ fontSize: 16, color: "#fff", marginBottom: 4 }}>
+              {pr.name}: {pr.weight} x {pr.reps} <span style={{ color: "#f97316" }}>({pr.est1rm} e1RM)</span>
+            </div>
+          ))}
+          <div style={{ fontSize: 13, color: "#666", marginTop: 12 }}>Damn. Keep going.</div>
+        </div>
+      </div>
+      <style>{`@keyframes gcf-fade { from { opacity: 0 } to { opacity: 1 } } @keyframes gcf-scale { from { transform: scale(0.8); opacity: 0 } to { transform: scale(1); opacity: 1 } }`}</style>
+    </>
+  );
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// WORKOUT COMPLETE MODAL
+// ═══════════════════════════════════════════════════════════════════
+function WorkoutComplete({ workout, onClose }) {
+  const totalSets = workout.exercises.reduce((a, e) => a + e.sets.filter(s => s.done).length, 0);
+  const totalVol = workout.exercises.reduce((a, e) => a + e.sets.filter(s => s.done).reduce((b, s) => b + s.weight * s.reps, 0), 0);
+  const summary = `${workout.name}\n${fmtDuration(workout.duration)} | ${workout.exercises.length} exercises | ${totalSets} sets\nVolume: ${totalVol.toLocaleString()} lbs\n\nLogged with GunnercFit Tracker`;
+
+  return (
+    <div style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.85)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 90, padding: 20 }} onClick={onClose}>
+      <div onClick={e => e.stopPropagation()} style={{ background: "#1a1a1a", borderRadius: 16, border: "1px solid #2a2a2a", padding: 24, maxWidth: 340, width: "100%", textAlign: "center", animation: "gcf-scale 0.3s" }}>
+        <div style={{ width: 52, height: 52, borderRadius: 14, background: "#166534", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 14px" }}>
+          <Check size={26} color="#4ade80" />
+        </div>
+        <div style={{ fontSize: 19, fontWeight: 800, marginBottom: 4 }}>Workout done.</div>
+        <div style={{ fontSize: 13, color: "#888", marginBottom: 18 }}>That's how you get bigger.</div>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6, marginBottom: 18 }}>
+          {[{ l: "Duration", v: fmtDuration(workout.duration) }, { l: "Sets", v: totalSets }, { l: "Volume", v: totalVol > 1000 ? `${(totalVol / 1000).toFixed(1)}k` : totalVol }].map((s, i) => (
+            <div key={i} style={{ background: "#111", borderRadius: 8, padding: "8px 6px" }}>
+              <div style={{ fontSize: 9, color: "#555", marginBottom: 1 }}>{s.l}</div>
+              <div style={{ fontSize: 16, fontWeight: 700 }}>{s.v}</div>
+            </div>
+          ))}
+        </div>
+        <button onClick={() => navigator.clipboard?.writeText(summary)}
+          style={{ width: "100%", padding: "9px 14px", background: "#222", border: "1px solid #333", borderRadius: 8, color: "#bbb", cursor: "pointer", fontSize: 12, fontWeight: 600, display: "flex", alignItems: "center", justifyContent: "center", gap: 5, marginBottom: 8 }}>
+          <Copy size={13} /> Copy summary
+        </button>
+        <button onClick={onClose}
+          style={{ width: "100%", padding: "11px 14px", background: "#f97316", border: "none", borderRadius: 8, color: "#000", cursor: "pointer", fontSize: 13, fontWeight: 700 }}>
+          Done
+        </button>
+        <div style={{ fontSize: 11, color: "#333", marginTop: 10 }}>Now go eat. Seriously.</div>
+      </div>
+    </div>
+  );
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// LANDING PAGE
+// ═══════════════════════════════════════════════════════════════════
+function LandingPage({ onAccess }) {
+  const [email, setEmail] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!email.includes("@")) return;
+    setSubmitting(true);
+    if (CONFIG.emailFormAction) { try { await fetch(CONFIG.emailFormAction, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email }), mode: "no-cors" }); } catch {} }
+    save("access", true); save("email", email); onAccess();
+  };
+
+  return (
+    <div style={{ minHeight: "100vh", background: "linear-gradient(180deg, #0a0a0a 0%, #1a0a00 50%, #0a0a0a 100%)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 20, textAlign: "center" }}>
+      <div style={{ marginBottom: 24 }}>
+        <div style={{ width: 56, height: 56, borderRadius: 14, background: "#f97316", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 12px", boxShadow: "0 0 40px #f9731644" }}>
+          <Flame size={28} color="#000" />
+        </div>
+        <h1 style={{ fontSize: 24, fontWeight: 800, letterSpacing: -1, marginBottom: 2 }}>GUNNERCFIT</h1>
+        <p style={{ fontSize: 10, color: "#555", letterSpacing: 2, fontWeight: 600 }}>WORKOUT TRACKER</p>
+      </div>
+      <div style={{ maxWidth: 380, marginBottom: 24 }}>
+        <h2 style={{ fontSize: 20, fontWeight: 800, lineHeight: 1.3, marginBottom: 8 }}>I was 120 lbs. I built the tracker I wish I had.</h2>
+        <p style={{ fontSize: 13, color: "#999", lineHeight: 1.6 }}>Log workouts. Track PRs. Watch yourself get stronger. Free. No ads. Built by someone who knows what it's like to be the skinny guy.</p>
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, maxWidth: 360, marginBottom: 24, width: "100%" }}>
+        {[{ icon: <Dumbbell size={15} />, t: "30+ exercises" }, { icon: <TrendingUp size={15} />, t: "Progress charts" }, { icon: <Trophy size={15} />, t: "PR tracking" }, { icon: <Timer size={15} />, t: "Rest timer" }, { icon: <Calendar size={15} />, t: "Workout programs" }, { icon: <Scale size={15} />, t: "Body weight log" }].map((f, i) => (
+          <div key={i} style={{ background: "#ffffff08", border: "1px solid #ffffff10", borderRadius: 10, padding: "10px 10px", display: "flex", alignItems: "center", gap: 7 }}>
+            <div style={{ color: "#f97316", flexShrink: 0 }}>{f.icon}</div>
+            <span style={{ fontSize: 11, color: "#ccc", fontWeight: 500 }}>{f.t}</span>
+          </div>
+        ))}
+      </div>
+      {CONFIG.emailFormAction ? (
+        <form onSubmit={handleSubmit} style={{ width: "100%", maxWidth: 360, marginBottom: 10 }}>
+          <div style={{ display: "flex", gap: 6, marginBottom: 8 }}>
+            <div style={{ position: "relative", flex: 1 }}>
+              <Mail size={14} style={{ position: "absolute", left: 12, top: "50%", transform: "translateY(-50%)", color: "#555" }} />
+              <input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="Your email" required
+                style={{ width: "100%", padding: "12px 12px 12px 36px", background: "#111", border: "1px solid #333", borderRadius: 10, color: "#fff", fontSize: 14, outline: "none" }} />
+            </div>
+            <button type="submit" disabled={submitting}
+              style={{ padding: "12px 20px", background: "#f97316", color: "#000", border: "none", borderRadius: 10, fontWeight: 700, fontSize: 13, cursor: "pointer", display: "flex", alignItems: "center", gap: 5, whiteSpace: "nowrap", opacity: submitting ? 0.6 : 1 }}>
+              {submitting ? "..." : <>Get In <ArrowRight size={14} /></>}
+            </button>
+          </div>
+          <p style={{ fontSize: 10, color: "#555" }}>Free forever. No spam. Just gains.</p>
+        </form>
+      ) : (
+        <button onClick={() => { save("access", true); onAccess(); }}
+          style={{ padding: "14px 34px", background: "#f97316", color: "#000", border: "none", borderRadius: 12, fontWeight: 700, fontSize: 14, cursor: "pointer", display: "flex", alignItems: "center", gap: 7, marginBottom: 10, boxShadow: "0 0 30px #f9731633" }}>
+          <Play size={16} /> Start Tracking
+        </button>
+      )}
+      <p style={{ fontSize: 11, color: "#444", marginTop: 4 }}>Built by <a href={CONFIG.instagram} target="_blank" rel="noopener" style={{ color: "#f97316", textDecoration: "none" }}>@gunnercfit</a></p>
+    </div>
+  );
+}
+
+// ═══════════════════════════════════════════════════════════════════
+// MAIN APP
+// ═══════════════════════════════════════════════════════════════════
+export default function App() {
+  const [hasAccess, setHasAccess] = useState(() => load("access", false));
   const [tab, setTab] = useState("log");
-  const [workouts, setWorkouts] = useState([]);
-  const [current, setCurrent] = useState(null);
+  const [workouts, setWorkouts] = useState(() => load("workouts", []));
+  const [current, setCurrent] = useState(() => load("current", null));
+  const [bodyWeights, setBodyWeights] = useState(() => load("bodyweights", []));
   const [search, setSearch] = useState("");
   const [catFilter, setCatFilter] = useState("All");
   const [rest, setRest] = useState(0);
   const [resting, setResting] = useState(false);
   const [progExercise, setProgExercise] = useState("bench-press");
+  const [progMode, setProgMode] = useState("strength");
   const [expandedWorkout, setExpandedWorkout] = useState(null);
   const [showExPicker, setShowExPicker] = useState(false);
+  const [showTemplates, setShowTemplates] = useState(false);
+  const [selectedTemplate, setSelectedTemplate] = useState(null);
+  const [showPR, setShowPR] = useState(null);
+  const [showComplete, setShowComplete] = useState(null);
+  const [newWeight, setNewWeight] = useState("");
   const timerRef = useRef(null);
   const fileRef = useRef(null);
 
-  // Rest timer
+  useEffect(() => { save("workouts", workouts); }, [workouts]);
+  useEffect(() => { save("current", current); }, [current]);
+  useEffect(() => { save("bodyweights", bodyWeights); }, [bodyWeights]);
+
   useEffect(() => {
-    if (resting && rest > 0) {
-      timerRef.current = setTimeout(() => setRest((r) => r - 1), 1000);
-    } else if (rest === 0 && resting) {
-      setResting(false);
-    }
+    if (resting && rest > 0) { timerRef.current = setTimeout(() => setRest(r => r - 1), 1000); }
+    else if (rest === 0 && resting) setResting(false);
     return () => clearTimeout(timerRef.current);
   }, [resting, rest]);
+
+  if (!hasAccess) return <LandingPage onAccess={() => setHasAccess(true)} />;
 
   const startRest = (s) => { setRest(s); setResting(true); };
   const stopRest = () => { setRest(0); setResting(false); };
 
-  // Workout CRUD
-  const startWorkout = () => {
-    const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-    const now = new Date();
-    setCurrent({ id: Date.now(), date: now.toISOString(), name: `${days[now.getDay()]} Workout`, exercises: [], notes: "", startTime: Date.now() });
-    setTab("log");
+  // Last time data
+  const getLastTime = (exerciseId) => {
+    for (const w of workouts) { const ex = w.exercises.find(e => e.exerciseId === exerciseId); if (ex) return ex.sets.filter(s => s.weight > 0 && s.reps > 0); }
+    return null;
   };
 
-  const addExercise = (ex) => {
-    setCurrent((w) => ({ ...w, exercises: [...w.exercises, { exerciseId: ex.id, exerciseName: ex.name, sets: [{ weight: 0, reps: 0, done: false }] }] }));
-    setShowExPicker(false);
-    setSearch("");
+  // Streak
+  const getStreak = () => {
+    if (!workouts.length) return 0;
+    const getWk = d => { const dt = new Date(d); dt.setDate(dt.getDate() - dt.getDay()); return `${dt.getFullYear()}-${dt.getMonth()}-${dt.getDate()}`; };
+    const weeks = new Set(workouts.map(w => getWk(w.date)));
+    let streak = 0, check = new Date();
+    for (let i = 0; i < 52; i++) { const k = getWk(check); if (weeks.has(k)) { streak++; check.setDate(check.getDate() - 7); } else if (i === 0) { check.setDate(check.getDate() - 7); } else break; }
+    return streak;
   };
-
-  const addSet = (ei) => {
-    setCurrent((w) => {
-      const exs = [...w.exercises];
-      const last = exs[ei].sets[exs[ei].sets.length - 1];
-      exs[ei] = { ...exs[ei], sets: [...exs[ei].sets, { weight: last.weight, reps: last.reps, done: false }] };
-      return { ...w, exercises: exs };
-    });
-  };
-
-  const updateSet = (ei, si, field, val) => {
-    setCurrent((w) => {
-      const exs = [...w.exercises];
-      const sets = [...exs[ei].sets];
-      sets[si] = { ...sets[si], [field]: field === "done" ? val : Number(val) || 0 };
-      exs[ei] = { ...exs[ei], sets };
-      return { ...w, exercises: exs };
-    });
-  };
-
-  const removeSet = (ei, si) => {
-    setCurrent((w) => {
-      const exs = [...w.exercises];
-      exs[ei] = { ...exs[ei], sets: exs[ei].sets.filter((_, i) => i !== si) };
-      return { ...w, exercises: exs.filter((e) => e.sets.length > 0) };
-    });
-  };
-
-  const removeExercise = (ei) => {
-    setCurrent((w) => ({ ...w, exercises: w.exercises.filter((_, i) => i !== ei) }));
-  };
-
-  const finishWorkout = () => {
-    const dur = Math.round((Date.now() - current.startTime) / 60000);
-    setWorkouts((w) => [{ ...current, duration: dur }, ...w]);
-    setCurrent(null);
-  };
-
-  const deleteWorkout = (id) => setWorkouts((w) => w.filter((x) => x.id !== id));
 
   // PRs
-  const getPRs = useCallback(() => {
+  const getExistingPRs = useCallback(() => {
     const prs = {};
-    workouts.forEach((w) =>
-      w.exercises.forEach((ex) =>
-        ex.sets.forEach((s) => {
-          if (s.weight > 0 && s.reps > 0) {
-            const e = calc1RM(s.weight, s.reps);
-            if (!prs[ex.exerciseId] || e > prs[ex.exerciseId].est1rm)
-              prs[ex.exerciseId] = { exerciseId: ex.exerciseId, exerciseName: ex.exerciseName, weight: s.weight, reps: s.reps, est1rm: e, date: w.date };
-          }
-        })
-      )
-    );
-    return Object.values(prs).sort((a, b) => b.est1rm - a.est1rm);
+    workouts.forEach(w => w.exercises.forEach(ex => ex.sets.forEach(s => {
+      if (s.weight > 0 && s.reps > 0) { const e = calc1RM(s.weight, s.reps); if (!prs[ex.exerciseId] || e > prs[ex.exerciseId].est1rm) prs[ex.exerciseId] = { exerciseId: ex.exerciseId, exerciseName: ex.exerciseName, weight: s.weight, reps: s.reps, est1rm: e, date: w.date }; }
+    })));
+    return prs;
+  }, [workouts]);
+  const getPRsList = useCallback(() => Object.values(getExistingPRs()).sort((a, b) => b.est1rm - a.est1rm), [getExistingPRs]);
+
+  // Progress
+  const getProgress = useCallback((exId) => {
+    const data = [];
+    [...workouts].reverse().forEach(w => w.exercises.forEach(ex => {
+      if (ex.exerciseId === exId) { let best = null, vol = 0; ex.sets.forEach(s => { if (s.weight > 0 && s.reps > 0) { vol += s.weight * s.reps; const e = calc1RM(s.weight, s.reps); if (!best || e > best.est1rm) best = { est1rm: e, weight: s.weight, reps: s.reps }; } }); if (best) data.push({ date: new Date(w.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }), est1rm: best.est1rm, weight: best.weight, volume: vol }); }
+    }));
+    return data;
   }, [workouts]);
 
-  // Progress data
-  const getProgress = useCallback(
-    (exId) => {
-      const data = [];
-      [...workouts].reverse().forEach((w) =>
-        w.exercises.forEach((ex) => {
-          if (ex.exerciseId === exId) {
-            let best = null;
-            let vol = 0;
-            ex.sets.forEach((s) => {
-              if (s.weight > 0 && s.reps > 0) {
-                vol += s.weight * s.reps;
-                const e = calc1RM(s.weight, s.reps);
-                if (!best || e > best.est1rm) best = { est1rm: e, weight: s.weight, reps: s.reps };
-              }
-            });
-            if (best) data.push({ date: new Date(w.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }), est1rm: best.est1rm, weight: best.weight, volume: vol });
-          }
-        })
-      );
-      return data;
-    },
-    [workouts]
-  );
-
-  // Export / Import
-  const exportData = () => {
-    const blob = new Blob([JSON.stringify({ workouts, version: 1 }, null, 2)], { type: "application/json" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "gunnercfit-workout-data.json";
-    a.click();
+  // Workout CRUD
+  const startWorkout = (name) => {
+    const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    setCurrent({ id: Date.now(), date: new Date().toISOString(), name: name || `${days[new Date().getDay()]} Workout`, exercises: [], notes: "", startTime: Date.now() });
+    setShowTemplates(false); setSelectedTemplate(null);
   };
 
-  const importData = (e) => {
-    const f = e.target.files[0];
-    if (!f) return;
-    const r = new FileReader();
-    r.onload = (ev) => {
-      try {
-        const d = JSON.parse(ev.target.result);
-        if (d.workouts) setWorkouts(d.workouts);
-      } catch {
-        alert("Invalid file format");
-      }
-    };
-    r.readAsText(f);
+  const loadTemplate = (tmpl, dayIdx) => {
+    const day = tmpl.days[dayIdx];
+    const exs = day.exercises.map(te => ({ exerciseId: te.id, exerciseName: EXERCISES.find(e => e.id === te.id)?.name || te.id, sets: Array.from({ length: te.sets }, () => ({ weight: 0, reps: 0, done: false })), templateReps: te.reps }));
+    setCurrent({ id: Date.now(), date: new Date().toISOString(), name: day.name, exercises: exs, notes: "", startTime: Date.now() });
+    setShowTemplates(false); setSelectedTemplate(null);
   };
 
-  const loadSample = () => setWorkouts(SAMPLE_WORKOUTS);
+  const addExercise = (ex) => { setCurrent(w => ({ ...w, exercises: [...w.exercises, { exerciseId: ex.id, exerciseName: ex.name, sets: [{ weight: 0, reps: 0, done: false }] }] })); setShowExPicker(false); setSearch(""); };
+  const addSet = (ei) => { setCurrent(w => { const exs = [...w.exercises]; const l = exs[ei].sets[exs[ei].sets.length - 1]; exs[ei] = { ...exs[ei], sets: [...exs[ei].sets, { weight: l.weight, reps: l.reps, done: false }] }; return { ...w, exercises: exs }; }); };
+  const updateSet = (ei, si, f, v) => { setCurrent(w => { const exs = [...w.exercises]; const sets = [...exs[ei].sets]; sets[si] = { ...sets[si], [f]: f === "done" ? v : Number(v) || 0 }; exs[ei] = { ...exs[ei], sets }; return { ...w, exercises: exs }; }); };
+  const removeSet = (ei, si) => { setCurrent(w => { const exs = [...w.exercises]; exs[ei] = { ...exs[ei], sets: exs[ei].sets.filter((_, i) => i !== si) }; return { ...w, exercises: exs.filter(e => e.sets.length > 0) }; }); };
+  const removeExercise = (ei) => setCurrent(w => ({ ...w, exercises: w.exercises.filter((_, i) => i !== ei) }));
 
-  // Filtered exercises
-  const filtered = EXERCISES.filter((ex) => {
-    const ms = ex.name.toLowerCase().includes(search.toLowerCase()) || ex.muscles.toLowerCase().includes(search.toLowerCase());
-    const mc = catFilter === "All" || ex.category === catFilter;
-    return ms && mc;
-  });
+  const finishWorkout = () => {
+    const dur = Math.max(1, Math.round((Date.now() - current.startTime) / 60000));
+    const done = { ...current, duration: dur };
+    const oldPRs = getExistingPRs();
+    const newPRs = [];
+    done.exercises.forEach(ex => ex.sets.forEach(s => {
+      if (s.weight > 0 && s.reps > 0 && s.done) { const e = calc1RM(s.weight, s.reps); if (!oldPRs[ex.exerciseId] || e > oldPRs[ex.exerciseId].est1rm) newPRs.push({ name: ex.exerciseName, weight: s.weight, reps: s.reps, est1rm: e }); }
+    }));
+    setWorkouts(w => [done, ...w]);
+    setCurrent(null);
+    if (newPRs.length) { setShowPR(newPRs); setTimeout(() => setShowComplete(done), 3500); }
+    else setShowComplete(done);
+  };
 
-  // Workout stats
-  const totalSets = current ? current.exercises.reduce((a, e) => a + e.sets.filter((s) => s.done).length, 0) : 0;
-  const totalVolume = current ? current.exercises.reduce((a, e) => a + e.sets.filter((s) => s.done).reduce((b, s) => b + s.weight * s.reps, 0), 0) : 0;
+  const cancelWorkout = () => { if (confirm("Discard this workout?")) setCurrent(null); };
+  const deleteWorkout = (id) => setWorkouts(w => w.filter(x => x.id !== id));
 
-  // Which exercises appear in history (for progress dropdown)
-  const loggedExercises = [...new Set(workouts.flatMap((w) => w.exercises.map((e) => e.exerciseId)))];
+  // Body weight
+  const addBodyWeight = () => { const w = parseFloat(newWeight); if (!w || w < 50 || w > 500) return; setBodyWeights(bw => [{ weight: w, date: new Date().toISOString() }, ...bw]); setNewWeight(""); };
 
-  // ─── Styles ──────────────────────────────────────────────────────
-  const bg = { background: "linear-gradient(180deg, #0a0a0a 0%, #111111 100%)", minHeight: "100vh", color: "#f5f5f5", fontFamily: "'Inter', -apple-system, sans-serif" };
-  const card = { background: "#1a1a1a", borderRadius: 12, border: "1px solid #2a2a2a", padding: 16 };
-  const cardSm = { ...card, padding: 12 };
-  const accent = "#f97316";
-  const accentDim = "#c2410c";
-  const btnPrimary = { background: accent, color: "#000", border: "none", borderRadius: 8, padding: "10px 20px", fontWeight: 700, cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", gap: 6, justifyContent: "center" };
-  const btnGhost = { background: "transparent", border: "1px solid #333", color: "#aaa", borderRadius: 8, padding: "8px 14px", cursor: "pointer", fontSize: 13, display: "flex", alignItems: "center", gap: 4 };
-  const inputStyle = { background: "#111", border: "1px solid #333", borderRadius: 8, color: "#fff", padding: "8px 12px", fontSize: 14, width: "100%", outline: "none" };
-  const numInput = { ...inputStyle, width: 70, textAlign: "center", padding: "8px 4px" };
-  const badge = (color) => ({ background: color + "22", color, borderRadius: 20, padding: "2px 10px", fontSize: 11, fontWeight: 600, letterSpacing: 0.5 });
+  // Export/Import
+  const exportData = () => { const b = new Blob([JSON.stringify({ workouts, bodyWeights, v: 2 }, null, 2)], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "gunnercfit-data.json"; a.click(); };
+  const importData = (e) => { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = ev => { try { const d = JSON.parse(ev.target.result); if (d.workouts) setWorkouts(d.workouts); if (d.bodyWeights) setBodyWeights(d.bodyWeights); } catch { alert("Invalid file"); } }; r.readAsText(f); };
 
-  // ─── Tab bar ─────────────────────────────────────────────────────
-  const tabs = [
-    { id: "log", icon: <Dumbbell size={16} />, label: "Log" },
-    { id: "history", icon: <History size={16} />, label: "History" },
-    { id: "progress", icon: <TrendingUp size={16} />, label: "Progress" },
-    { id: "prs", icon: <Trophy size={16} />, label: "PRs" },
-    { id: "exercises", icon: <BookOpen size={16} />, label: "Exercises" },
-  ];
+  // Computed
+  const filtered = EXERCISES.filter(ex => (ex.name.toLowerCase().includes(search.toLowerCase()) || ex.muscles.toLowerCase().includes(search.toLowerCase())) && (catFilter === "All" || ex.category === catFilter));
+  const totalSets = current ? current.exercises.reduce((a, e) => a + e.sets.filter(s => s.done).length, 0) : 0;
+  const totalVolume = current ? current.exercises.reduce((a, e) => a + e.sets.filter(s => s.done).reduce((b, s) => b + s.weight * s.reps, 0), 0) : 0;
+  const loggedExercises = [...new Set(workouts.flatMap(w => w.exercises.map(e => e.exerciseId)))];
+  const streak = getStreak();
+  const bwData = [...bodyWeights].reverse().map(bw => ({ date: new Date(bw.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }), weight: bw.weight }));
+
+  // Styles
+  const A = "#f97316";
+  const card = { background: "#1a1a1a", borderRadius: 12, border: "1px solid #2a2a2a", padding: 14 };
+  const cardSm = { ...card, padding: 10 };
+  const btnP = { background: A, color: "#000", border: "none", borderRadius: 8, padding: "10px 18px", fontWeight: 700, cursor: "pointer", fontSize: 13, display: "flex", alignItems: "center", gap: 5, justifyContent: "center" };
+  const btnG = { background: "transparent", border: "1px solid #2a2a2a", color: "#999", borderRadius: 8, padding: "7px 12px", cursor: "pointer", fontSize: 12, display: "flex", alignItems: "center", gap: 4 };
+  const inp = { background: "#111", border: "1px solid #2a2a2a", borderRadius: 8, color: "#fff", padding: "8px 12px", fontSize: 13, width: "100%", outline: "none" };
+  const numI = { ...inp, textAlign: "center", padding: "7px 4px" };
+  const badge = c => ({ background: c + "22", color: c, borderRadius: 16, padding: "2px 8px", fontSize: 10, fontWeight: 600 });
+  const tabs = [{ id: "log", icon: <Dumbbell size={15} />, l: "Log" }, { id: "history", icon: <History size={15} />, l: "History" }, { id: "progress", icon: <TrendingUp size={15} />, l: "Progress" }, { id: "prs", icon: <Trophy size={15} />, l: "PRs" }, { id: "exercises", icon: <BookOpen size={15} />, l: "Library" }];
 
   return (
-    <div style={bg}>
-      {/* ─── Header ─────────────────────────────────────────── */}
-      <div style={{ padding: "20px 20px 0", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <div style={{ background: accent, borderRadius: 10, width: 36, height: 36, display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <Flame size={20} color="#000" />
-          </div>
-          <div>
-            <div style={{ fontSize: 18, fontWeight: 800, letterSpacing: -0.5 }}>GUNNERCFIT</div>
-            <div style={{ fontSize: 11, color: "#666", fontWeight: 500, letterSpacing: 1 }}>WORKOUT LOGGER</div>
-          </div>
+    <div style={{ background: "linear-gradient(180deg, #0a0a0a 0%, #111 100%)", minHeight: "100vh", color: "#f5f5f5" }}>
+      {showPR && <PRCelebration prs={showPR} onClose={() => setShowPR(null)} />}
+      {showComplete && <WorkoutComplete workout={showComplete} onClose={() => setShowComplete(null)} />}
+
+      {/* Header */}
+      <div style={{ padding: "12px 16px 0", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
+          <div style={{ background: A, borderRadius: 7, width: 28, height: 28, display: "flex", alignItems: "center", justifyContent: "center" }}><Flame size={14} color="#000" /></div>
+          <div><div style={{ fontSize: 13, fontWeight: 800, letterSpacing: -0.5 }}>GUNNERCFIT</div><div style={{ fontSize: 8, color: "#444", fontWeight: 500, letterSpacing: 1 }}>WORKOUT TRACKER</div></div>
         </div>
-        <div style={{ display: "flex", gap: 6 }}>
-          <button onClick={exportData} style={btnGhost} title="Export data"><Download size={14} /></button>
-          <button onClick={() => fileRef.current?.click()} style={btnGhost} title="Import data"><Upload size={14} /></button>
+        <div style={{ display: "flex", gap: 4 }}>
+          <button onClick={exportData} style={btnG}><Download size={12} /></button>
+          <button onClick={() => fileRef.current?.click()} style={btnG}><Upload size={12} /></button>
           <input ref={fileRef} type="file" accept=".json" onChange={importData} style={{ display: "none" }} />
         </div>
       </div>
 
-      {/* ─── Rest Timer Banner ──────────────────────────────── */}
       {resting && (
-        <div style={{ margin: "12px 20px 0", background: "linear-gradient(135deg, #7c2d12, #c2410c)", borderRadius: 12, padding: "12px 16px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <Timer size={20} />
-            <span style={{ fontWeight: 700, fontSize: 22, fontVariantNumeric: "tabular-nums" }}>{fmtTime(rest)}</span>
-            <span style={{ color: "#fed7aa", fontSize: 13 }}>rest</span>
-          </div>
-          <button onClick={stopRest} style={{ background: "rgba(0,0,0,0.3)", border: "none", color: "#fff", borderRadius: 8, padding: "6px 14px", cursor: "pointer", fontSize: 13, fontWeight: 600 }}>Skip</button>
+        <div style={{ margin: "8px 16px 0", background: "linear-gradient(135deg, #7c2d12, #c2410c)", borderRadius: 10, padding: "9px 14px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 7 }}><Timer size={16} /><span style={{ fontWeight: 700, fontSize: 19, fontVariantNumeric: "tabular-nums" }}>{fmtTime(rest)}</span><span style={{ color: "#fed7aa", fontSize: 11 }}>rest</span></div>
+          <button onClick={stopRest} style={{ background: "rgba(0,0,0,0.3)", border: "none", color: "#fff", borderRadius: 6, padding: "4px 11px", cursor: "pointer", fontSize: 11, fontWeight: 600 }}>Skip</button>
         </div>
       )}
 
-      {/* ─── Content ────────────────────────────────────────── */}
-      <div style={{ padding: "16px 20px 100px" }}>
-
-        {/* ═══ LOG TAB ══════════════════════════════════════════ */}
-        {tab === "log" && !current && (
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 60, gap: 20 }}>
-            <div style={{ width: 80, height: 80, borderRadius: 20, background: "#1a1a1a", display: "flex", alignItems: "center", justifyContent: "center", border: "1px solid #2a2a2a" }}>
-              <Dumbbell size={36} color={accent} />
+      <div style={{ padding: "12px 16px 96px" }}>
+        {/* LOG - Home */}
+        {tab === "log" && !current && !showTemplates && (
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 32, gap: 14 }}>
+            {streak > 0 && <div style={{ display: "flex", alignItems: "center", gap: 5, background: "#f9731615", border: "1px solid #f9731633", borderRadius: 16, padding: "5px 12px" }}><Flame size={13} color={A} /><span style={{ fontSize: 12, fontWeight: 700, color: A }}>{streak} week streak</span></div>}
+            <div style={{ width: 60, height: 60, borderRadius: 14, background: "#1a1a1a", display: "flex", alignItems: "center", justifyContent: "center", border: "1px solid #2a2a2a" }}><Dumbbell size={26} color={A} /></div>
+            <div style={{ textAlign: "center" }}><div style={{ fontSize: 19, fontWeight: 800, marginBottom: 3 }}>Time to train.</div><div style={{ color: "#555", fontSize: 12 }}>Start empty or pick a program.</div></div>
+            <div style={{ display: "flex", gap: 8, width: "100%", maxWidth: 300 }}>
+              <button onClick={() => startWorkout()} style={{ ...btnP, flex: 1, padding: "12px 14px", borderRadius: 10 }}><Play size={15} /> Empty</button>
+              <button onClick={() => setShowTemplates(true)} style={{ ...btnP, flex: 1, padding: "12px 14px", borderRadius: 10, background: "#1a1a1a", color: A, border: `1px solid ${A}44` }}><BookOpen size={15} /> Program</button>
             </div>
-            <div style={{ textAlign: "center" }}>
-              <div style={{ fontSize: 22, fontWeight: 800, marginBottom: 6 }}>Ready to train?</div>
-              <div style={{ color: "#666", fontSize: 14 }}>Every rep counts. Let's get to work.</div>
-            </div>
-            <button onClick={startWorkout} style={{ ...btnPrimary, padding: "14px 32px", fontSize: 16, borderRadius: 12 }}>
-              <Play size={18} /> Start Workout
-            </button>
-            {workouts.length === 0 && (
-              <button onClick={loadSample} style={{ ...btnGhost, marginTop: 8, fontSize: 12 }}>
-                Load sample data to explore
-              </button>
-            )}
+            {workouts.length > 0 && <div style={{ color: "#333", fontSize: 11 }}>{workouts.length} workout{workouts.length !== 1 ? "s" : ""} logged</div>}
           </div>
         )}
 
-        {tab === "log" && current && (
+        {/* LOG - Templates */}
+        {tab === "log" && !current && showTemplates && (
           <div>
-            {/* Workout header */}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
-              <input
-                value={current.name}
-                onChange={(e) => setCurrent((w) => ({ ...w, name: e.target.value }))}
-                style={{ ...inputStyle, fontSize: 18, fontWeight: 700, background: "transparent", border: "none", padding: 0, width: "auto", flex: 1 }}
-              />
-              <button onClick={finishWorkout} style={{ ...btnPrimary, padding: "8px 16px" }}>
-                <Check size={16} /> Finish
-              </button>
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
+              <div style={{ fontSize: 17, fontWeight: 800 }}>Programs</div>
+              <button onClick={() => { setShowTemplates(false); setSelectedTemplate(null); }} style={{ background: "none", border: "none", color: "#444", cursor: "pointer" }}><X size={17} /></button>
             </div>
-
-            {/* Live stats */}
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10, marginBottom: 16 }}>
-              {[
-                { icon: <Clock size={14} color={accent} />, label: "Duration", val: fmtDuration(Math.round((Date.now() - current.startTime) / 60000)) },
-                { icon: <Target size={14} color={accent} />, label: "Sets", val: totalSets },
-                { icon: <Zap size={14} color={accent} />, label: "Volume", val: totalVolume > 1000 ? `${(totalVolume / 1000).toFixed(1)}k` : totalVolume + " lbs" },
-              ].map((s, i) => (
-                <div key={i} style={cardSm}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 4, marginBottom: 4 }}>{s.icon}<span style={{ fontSize: 11, color: "#666" }}>{s.label}</span></div>
-                  <div style={{ fontSize: 18, fontWeight: 700 }}>{s.val}</div>
-                </div>
-              ))}
-            </div>
-
-            {/* Exercises */}
-            {current.exercises.map((ex, ei) => (
-              <div key={ei} style={{ ...card, marginBottom: 12 }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
-                  <div style={{ fontWeight: 700, fontSize: 15 }}>{ex.exerciseName}</div>
-                  <button onClick={() => removeExercise(ei)} style={{ background: "none", border: "none", color: "#555", cursor: "pointer" }}><Trash2 size={14} /></button>
-                </div>
-                <div style={{ display: "grid", gridTemplateColumns: "36px 1fr 1fr 36px 36px", gap: 6, alignItems: "center", marginBottom: 6 }}>
-                  <span style={{ fontSize: 11, color: "#555", textAlign: "center" }}>SET</span>
-                  <span style={{ fontSize: 11, color: "#555", textAlign: "center" }}>LBS</span>
-                  <span style={{ fontSize: 11, color: "#555", textAlign: "center" }}>REPS</span>
-                  <span></span><span></span>
-                </div>
-                {ex.sets.map((s, si) => (
-                  <div key={si} style={{ display: "grid", gridTemplateColumns: "36px 1fr 1fr 36px 36px", gap: 6, alignItems: "center", marginBottom: 6 }}>
-                    <span style={{ fontSize: 13, color: "#555", textAlign: "center", fontWeight: 600 }}>{si + 1}</span>
-                    <input type="number" value={s.weight || ""} placeholder="0" onChange={(e) => updateSet(ei, si, "weight", e.target.value)} style={{ ...numInput, width: "100%" }} />
-                    <input type="number" value={s.reps || ""} placeholder="0" onChange={(e) => updateSet(ei, si, "reps", e.target.value)} style={{ ...numInput, width: "100%" }} />
-                    <button
-                      onClick={() => { updateSet(ei, si, "done", !s.done); if (!s.done) startRest(90); }}
-                      style={{ width: 32, height: 32, borderRadius: 8, border: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
-                        background: s.done ? "#166534" : "#222", color: s.done ? "#4ade80" : "#555" }}
-                    >
-                      <Check size={16} />
-                    </button>
-                    <button onClick={() => removeSet(ei, si)} style={{ width: 32, height: 32, borderRadius: 8, border: "none", background: "#1c1111", color: "#7f1d1d", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                      <X size={14} />
-                    </button>
+            <div style={{ fontSize: 12, color: "#555", marginBottom: 12 }}>What I'd tell my 120 lb self to run. Tap a day to load it.</div>
+            {TEMPLATES.map(t => (
+              <div key={t.id} style={{ ...card, marginBottom: 8 }}>
+                <div style={{ cursor: "pointer" }} onClick={() => setSelectedTemplate(selectedTemplate === t.id ? null : t.id)}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+                    <div><div style={{ fontWeight: 700, fontSize: 14 }}>{t.name}</div><div style={{ fontSize: 11, color: "#777", marginTop: 2 }}>{t.desc}</div></div>
+                    <span style={badge(t.tag === "Beginner" ? "#4ade80" : A)}>{t.tag}</span>
                   </div>
-                ))}
-                <button onClick={() => addSet(ei)} style={{ ...btnGhost, width: "100%", marginTop: 6, justifyContent: "center", fontSize: 12 }}>
-                  <Plus size={14} /> Add Set
-                </button>
+                </div>
+                {selectedTemplate === t.id && (
+                  <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid #222" }}>
+                    {t.days.map((day, di) => (
+                      <button key={di} onClick={() => loadTemplate(t, di)} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%", background: "#111", border: "1px solid #1a1a1a", borderRadius: 8, padding: "9px 10px", marginBottom: 5, cursor: "pointer", color: "#ccc", textAlign: "left" }}>
+                        <div><div style={{ fontWeight: 600, fontSize: 12 }}>{day.name}</div><div style={{ fontSize: 10, color: "#555" }}>{day.exercises.length} exercises</div></div>
+                        <Play size={13} color={A} />
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
+          </div>
+        )}
 
-            {/* Add exercise */}
+        {/* LOG - Active */}
+        {tab === "log" && current && (
+          <div>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 6 }}>
+              <input value={current.name} onChange={e => setCurrent(w => ({ ...w, name: e.target.value }))} style={{ ...inp, fontSize: 16, fontWeight: 700, background: "transparent", border: "none", padding: 0, flex: 1 }} />
+              <div style={{ display: "flex", gap: 4 }}>
+                <button onClick={cancelWorkout} style={{ ...btnG, padding: "6px 9px", color: "#444" }}><X size={14} /></button>
+                <button onClick={finishWorkout} style={{ ...btnP, padding: "6px 13px" }}><Check size={14} /> Done</button>
+              </div>
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6, marginBottom: 12 }}>
+              {[{ i: <Clock size={12} color={A} />, l: "Time", v: fmtDuration(Math.round((Date.now() - current.startTime) / 60000)) }, { i: <Target size={12} color={A} />, l: "Sets", v: totalSets }, { i: <Zap size={12} color={A} />, l: "Volume", v: totalVolume > 1000 ? `${(totalVolume / 1000).toFixed(1)}k` : `${totalVolume}` }].map((s, i) => (
+                <div key={i} style={cardSm}><div style={{ display: "flex", alignItems: "center", gap: 3, marginBottom: 1 }}>{s.i}<span style={{ fontSize: 9, color: "#444" }}>{s.l}</span></div><div style={{ fontSize: 15, fontWeight: 700 }}>{s.v}</div></div>
+              ))}
+            </div>
+            {current.exercises.map((ex, ei) => {
+              const lt = getLastTime(ex.exerciseId);
+              return (
+                <div key={ei} style={{ ...card, marginBottom: 7 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 3 }}>
+                    <div style={{ fontWeight: 700, fontSize: 13 }}>{ex.exerciseName}</div>
+                    <button onClick={() => removeExercise(ei)} style={{ background: "none", border: "none", color: "#333", cursor: "pointer", padding: 3 }}><Trash2 size={12} /></button>
+                  </div>
+                  {lt && <div style={{ fontSize: 10, color: "#444", marginBottom: 6, display: "flex", alignItems: "center", gap: 3 }}><RotateCcw size={9} /> Last: {lt.slice(0, 3).map(s => `${s.weight}x${s.reps}`).join(", ")}</div>}
+                  {ex.templateReps && <div style={{ fontSize: 10, color: A, marginBottom: 6, fontWeight: 600 }}>Target: {ex.templateReps} reps</div>}
+                  <div style={{ display: "grid", gridTemplateColumns: "26px 1fr 1fr 30px 30px", gap: 4, alignItems: "center", marginBottom: 4 }}>
+                    <span style={{ fontSize: 8, color: "#333", textAlign: "center" }}>SET</span><span style={{ fontSize: 8, color: "#333", textAlign: "center" }}>LBS</span><span style={{ fontSize: 8, color: "#333", textAlign: "center" }}>REPS</span><span /><span />
+                  </div>
+                  {ex.sets.map((s, si) => (
+                    <div key={si} style={{ display: "grid", gridTemplateColumns: "26px 1fr 1fr 30px 30px", gap: 4, alignItems: "center", marginBottom: 4 }}>
+                      <span style={{ fontSize: 11, color: "#333", textAlign: "center", fontWeight: 600 }}>{si + 1}</span>
+                      <input type="number" inputMode="numeric" value={s.weight || ""} placeholder="0" onChange={e => updateSet(ei, si, "weight", e.target.value)} style={{ ...numI }} />
+                      <input type="number" inputMode="numeric" value={s.reps || ""} placeholder="0" onChange={e => updateSet(ei, si, "reps", e.target.value)} style={{ ...numI }} />
+                      <button onClick={() => { updateSet(ei, si, "done", !s.done); if (!s.done) startRest(90); }}
+                        style={{ width: 28, height: 28, borderRadius: 6, border: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", background: s.done ? "#166534" : "#1a1a1a", color: s.done ? "#4ade80" : "#333", transition: "all 0.15s" }}><Check size={14} /></button>
+                      <button onClick={() => removeSet(ei, si)} style={{ width: 28, height: 28, borderRadius: 6, border: "none", background: "#1c1111", color: "#7f1d1d", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}><X size={12} /></button>
+                    </div>
+                  ))}
+                  <button onClick={() => addSet(ei)} style={{ ...btnG, width: "100%", marginTop: 2, justifyContent: "center", fontSize: 10, padding: "5px 8px" }}><Plus size={12} /> Add Set</button>
+                </div>
+              );
+            })}
             {!showExPicker ? (
-              <button onClick={() => setShowExPicker(true)} style={{ ...btnPrimary, width: "100%", marginTop: 4, background: "#222", color: accent, border: `1px solid ${accent}33` }}>
-                <Plus size={16} /> Add Exercise
-              </button>
+              <button onClick={() => setShowExPicker(true)} style={{ ...btnP, width: "100%", marginTop: 3, background: "#1a1a1a", color: A, border: `1px solid ${A}33` }}><Plus size={14} /> Add Exercise</button>
             ) : (
-              <div style={{ ...card, marginTop: 4 }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
-                  <span style={{ fontWeight: 700 }}>Add Exercise</span>
-                  <button onClick={() => { setShowExPicker(false); setSearch(""); }} style={{ background: "none", border: "none", color: "#555", cursor: "pointer" }}><X size={16} /></button>
+              <div style={{ ...card, marginTop: 3 }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
+                  <span style={{ fontWeight: 700, fontSize: 12 }}>Add Exercise</span>
+                  <button onClick={() => { setShowExPicker(false); setSearch(""); setCatFilter("All"); }} style={{ background: "none", border: "none", color: "#444", cursor: "pointer" }}><X size={14} /></button>
                 </div>
-                <div style={{ position: "relative", marginBottom: 10 }}>
-                  <Search size={14} style={{ position: "absolute", left: 10, top: 11, color: "#555" }} />
-                  <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search exercises..." style={{ ...inputStyle, paddingLeft: 32 }} />
-                </div>
-                <div style={{ display: "flex", gap: 6, marginBottom: 10, flexWrap: "wrap" }}>
-                  {CATEGORIES.map((c) => (
-                    <button key={c} onClick={() => setCatFilter(c)}
-                      style={{ padding: "4px 12px", borderRadius: 20, border: "none", cursor: "pointer", fontSize: 12, fontWeight: 600,
-                        background: catFilter === c ? accent : "#222", color: catFilter === c ? "#000" : "#888" }}>
-                      {c}
-                    </button>
-                  ))}
-                </div>
-                <div style={{ maxHeight: 240, overflowY: "auto" }}>
-                  {filtered.map((ex) => (
-                    <button key={ex.id} onClick={() => addExercise(ex)}
-                      style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%", background: "transparent", border: "none", borderBottom: "1px solid #222", padding: "10px 4px", cursor: "pointer", color: "#ddd", textAlign: "left" }}>
-                      <div>
-                        <div style={{ fontWeight: 600, fontSize: 14 }}>{ex.name}</div>
-                        <div style={{ fontSize: 11, color: "#666" }}>{ex.muscles}</div>
-                      </div>
-                      <ChevronRight size={14} color="#555" />
-                    </button>
-                  ))}
-                </div>
+                <div style={{ position: "relative", marginBottom: 5 }}><Search size={12} style={{ position: "absolute", left: 9, top: 9, color: "#444" }} /><input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search..." style={{ ...inp, paddingLeft: 28, fontSize: 12 }} autoFocus /></div>
+                <div style={{ display: "flex", gap: 4, marginBottom: 5, flexWrap: "wrap" }}>{CATEGORIES.map(c => <button key={c} onClick={() => setCatFilter(c)} style={{ padding: "3px 8px", borderRadius: 12, border: "none", cursor: "pointer", fontSize: 10, fontWeight: 600, background: catFilter === c ? A : "#1a1a1a", color: catFilter === c ? "#000" : "#666" }}>{c}</button>)}</div>
+                <div style={{ maxHeight: 190, overflowY: "auto" }}>{filtered.map(ex => (
+                  <button key={ex.id} onClick={() => addExercise(ex)} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%", background: "transparent", border: "none", borderBottom: "1px solid #111", padding: "7px 2px", cursor: "pointer", color: "#ccc", textAlign: "left" }}>
+                    <div><div style={{ fontWeight: 600, fontSize: 12 }}>{ex.name}</div><div style={{ fontSize: 9, color: "#444" }}>{ex.muscles}</div></div><ChevronRight size={12} color="#333" />
+                  </button>
+                ))}</div>
               </div>
             )}
-
-            {/* Rest timer presets */}
-            {current.exercises.length > 0 && (
-              <div style={{ display: "flex", gap: 6, marginTop: 12, justifyContent: "center" }}>
-                <span style={{ fontSize: 11, color: "#555", display: "flex", alignItems: "center", gap: 4 }}><Timer size={12} /> Rest:</span>
-                {REST_PRESETS.map((s) => (
-                  <button key={s} onClick={() => startRest(s)} style={{ padding: "4px 10px", borderRadius: 6, border: "none", cursor: "pointer", fontSize: 12, fontWeight: 600, background: "#222", color: "#888" }}>
-                    {s}s
-                  </button>
-                ))}
+            {current.exercises.length > 0 && !showExPicker && (
+              <div style={{ display: "flex", gap: 4, marginTop: 8, justifyContent: "center" }}>
+                <span style={{ fontSize: 9, color: "#333", display: "flex", alignItems: "center", gap: 3 }}><Timer size={10} /> Rest:</span>
+                {REST_PRESETS.map(s => <button key={s} onClick={() => startRest(s)} style={{ padding: "3px 7px", borderRadius: 4, border: "none", cursor: "pointer", fontSize: 10, fontWeight: 600, background: "#1a1a1a", color: "#666" }}>{s}s</button>)}
               </div>
             )}
           </div>
         )}
 
-        {/* ═══ HISTORY TAB ═══════════════════════════════════════ */}
+        {/* HISTORY */}
         {tab === "history" && (
           <div>
-            <div style={{ fontSize: 20, fontWeight: 800, marginBottom: 4 }}>Workout History</div>
-            <div style={{ fontSize: 13, color: "#666", marginBottom: 16 }}>{workouts.length} workouts logged</div>
-            {workouts.length === 0 ? (
-              <div style={{ ...card, textAlign: "center", padding: 40, color: "#555" }}>
-                <History size={32} style={{ marginBottom: 12, opacity: 0.4 }} />
-                <div>No workouts yet. Get after it!</div>
-                <button onClick={loadSample} style={{ ...btnGhost, margin: "16px auto 0", fontSize: 12 }}>Load sample data</button>
-              </div>
-            ) : (
-              workouts.map((w) => (
-                <div key={w.id} style={{ ...card, marginBottom: 10, cursor: "pointer" }} onClick={() => setExpandedWorkout(expandedWorkout === w.id ? null : w.id)}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                    <div>
-                      <div style={{ fontWeight: 700, fontSize: 15 }}>{w.name}</div>
-                      <div style={{ fontSize: 12, color: "#666", marginTop: 2 }}>{fmtDate(w.date)} · {fmtDuration(w.duration)} · {w.exercises.length} exercises</div>
-                    </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-                      <span style={badge(accent)}>
-                        {w.exercises.reduce((a, e) => a + e.sets.length, 0)} sets
-                      </span>
-                      <button onClick={(e) => { e.stopPropagation(); deleteWorkout(w.id); }} style={{ background: "none", border: "none", color: "#444", cursor: "pointer" }}><Trash2 size={14} /></button>
-                    </div>
-                  </div>
-                  {expandedWorkout === w.id && (
-                    <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid #2a2a2a" }}>
-                      {w.exercises.map((ex, i) => (
-                        <div key={i} style={{ marginBottom: 10 }}>
-                          <div style={{ fontWeight: 600, fontSize: 13, color: accent, marginBottom: 4 }}>{ex.exerciseName}</div>
-                          {ex.sets.map((s, si) => (
-                            <div key={si} style={{ fontSize: 13, color: "#999", paddingLeft: 12 }}>
-                              Set {si + 1}: {s.weight} lbs × {s.reps} reps {s.weight > 0 && s.reps > 0 && <span style={{ color: "#555" }}>· est 1RM: {calc1RM(s.weight, s.reps)}</span>}
-                            </div>
-                          ))}
-                        </div>
-                      ))}
-                    </div>
-                  )}
+            <div style={{ fontSize: 17, fontWeight: 800, marginBottom: 2 }}>History</div>
+            <div style={{ fontSize: 11, color: "#555", marginBottom: 12 }}>{workouts.length} workout{workouts.length !== 1 ? "s" : ""} in the books</div>
+            {workouts.length === 0 ? <div style={{ ...card, textAlign: "center", padding: 32, color: "#444" }}><History size={26} style={{ marginBottom: 8, opacity: 0.4 }} /><div>Nothing here yet. Go train.</div></div> : workouts.map(w => (
+              <div key={w.id} style={{ ...card, marginBottom: 7, cursor: "pointer" }} onClick={() => setExpandedWorkout(expandedWorkout === w.id ? null : w.id)}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                  <div style={{ flex: 1 }}><div style={{ fontWeight: 700, fontSize: 13 }}>{w.name}</div><div style={{ fontSize: 10, color: "#444", marginTop: 1 }}>{fmtDate(w.date)} · {fmtDuration(w.duration)} · {w.exercises.length} exercise{w.exercises.length !== 1 ? "s" : ""}</div></div>
+                  <ChevronDown size={13} color="#333" style={{ transform: expandedWorkout === w.id ? "rotate(180deg)" : "none", transition: "0.2s" }} />
                 </div>
-              ))
-            )}
+                {expandedWorkout === w.id && (
+                  <div style={{ marginTop: 8, paddingTop: 8, borderTop: "1px solid #1a1a1a" }}>
+                    {w.exercises.map((ex, i) => <div key={i} style={{ marginBottom: 6 }}><div style={{ fontWeight: 600, fontSize: 11, color: A, marginBottom: 2 }}>{ex.exerciseName}</div>{ex.sets.map((s, si) => <div key={si} style={{ fontSize: 11, color: "#777", paddingLeft: 8 }}>{s.weight} x {s.reps} {s.weight > 0 && s.reps > 0 && <span style={{ color: "#333" }}>· e1RM {calc1RM(s.weight, s.reps)}</span>}</div>)}</div>)}
+                    <button onClick={e => { e.stopPropagation(); deleteWorkout(w.id); }} style={{ ...btnG, fontSize: 10, color: "#ef4444", borderColor: "#ef444422", marginTop: 3, padding: "4px 8px" }}><Trash2 size={10} /> Delete</button>
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         )}
 
-        {/* ═══ PROGRESS TAB ══════════════════════════════════════ */}
+        {/* PROGRESS */}
         {tab === "progress" && (
           <div>
-            <div style={{ fontSize: 20, fontWeight: 800, marginBottom: 4 }}>Progress</div>
-            <div style={{ fontSize: 13, color: "#666", marginBottom: 16 }}>Track your strength gains over time</div>
-            {loggedExercises.length === 0 ? (
-              <div style={{ ...card, textAlign: "center", padding: 40, color: "#555" }}>
-                <TrendingUp size={32} style={{ marginBottom: 12, opacity: 0.4 }} />
-                <div>Log some workouts to see progress charts</div>
-                <button onClick={loadSample} style={{ ...btnGhost, margin: "16px auto 0", fontSize: 12 }}>Load sample data</button>
+            <div style={{ fontSize: 17, fontWeight: 800, marginBottom: 2 }}>Progress</div>
+            <div style={{ fontSize: 11, color: "#555", marginBottom: 12 }}>This is where the work shows up</div>
+            <div style={{ display: "flex", gap: 5, marginBottom: 12 }}>{[{ id: "strength", l: "Strength" }, { id: "bodyweight", l: "Body Weight" }].map(m => <button key={m.id} onClick={() => setProgMode(m.id)} style={{ padding: "6px 14px", borderRadius: 7, border: "none", cursor: "pointer", fontSize: 11, fontWeight: 600, background: progMode === m.id ? A : "#1a1a1a", color: progMode === m.id ? "#000" : "#777" }}>{m.l}</button>)}</div>
+            {progMode === "strength" && (loggedExercises.length === 0 ? <div style={{ ...card, textAlign: "center", padding: 32, color: "#444" }}><TrendingUp size={26} style={{ marginBottom: 8, opacity: 0.4 }} /><div>Log some workouts first.</div></div> : <>
+              <select value={progExercise} onChange={e => setProgExercise(e.target.value)} style={{ ...inp, marginBottom: 12, cursor: "pointer" }}>{loggedExercises.map(id => { const ex = EXERCISES.find(e => e.id === id); return <option key={id} value={id}>{ex?.name || id}</option>; })}</select>
+              <div style={{ ...card, marginBottom: 8 }}><div style={{ fontSize: 12, fontWeight: 700, marginBottom: 8 }}>Estimated 1RM</div>{getProgress(progExercise).length > 1 ? <ResponsiveContainer width="100%" height={160}><AreaChart data={getProgress(progExercise)}><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor={A} stopOpacity={0.3} /><stop offset="95%" stopColor={A} stopOpacity={0} /></linearGradient></defs><CartesianGrid strokeDasharray="3 3" stroke="#1a1a1a" /><XAxis dataKey="date" tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" /><YAxis tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" unit=" lbs" /><Tooltip contentStyle={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: 8, fontSize: 11 }} /><Area type="monotone" dataKey="est1rm" stroke={A} strokeWidth={2} fill="url(#g1)" dot={{ fill: A, r: 3 }} name="Est 1RM" /></AreaChart></ResponsiveContainer> : <div style={{ textAlign: "center", padding: 12, color: "#333", fontSize: 11 }}>Need 2+ sessions</div>}</div>
+              <div style={card}><div style={{ fontSize: 12, fontWeight: 700, marginBottom: 8 }}>Volume per session</div>{getProgress(progExercise).length > 1 ? <ResponsiveContainer width="100%" height={160}><BarChart data={getProgress(progExercise)}><CartesianGrid strokeDasharray="3 3" stroke="#1a1a1a" /><XAxis dataKey="date" tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" /><YAxis tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" /><Tooltip contentStyle={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: 8, fontSize: 11 }} /><Bar dataKey="volume" fill={A} radius={[3, 3, 0, 0]} name="Volume" /></BarChart></ResponsiveContainer> : <div style={{ textAlign: "center", padding: 12, color: "#333", fontSize: 11 }}>Need 2+ sessions</div>}</div>
+            </>)}
+            {progMode === "bodyweight" && <>
+              <div style={{ ...card, marginBottom: 8 }}>
+                <div style={{ fontSize: 12, fontWeight: 700, marginBottom: 6 }}>Log your weight</div>
+                <div style={{ display: "flex", gap: 5 }}><input type="number" inputMode="decimal" value={newWeight} onChange={e => setNewWeight(e.target.value)} placeholder="lbs" style={{ ...inp, flex: 1, fontSize: 15, fontWeight: 600 }} /><button onClick={addBodyWeight} style={{ ...btnP, padding: "8px 16px" }}><Plus size={14} /> Log</button></div>
+                {bodyWeights.length > 0 && <div style={{ marginTop: 8, display: "flex", gap: 10 }}>
+                  <div><span style={{ fontSize: 9, color: "#444" }}>Current</span><div style={{ fontSize: 16, fontWeight: 700 }}>{bodyWeights[0].weight} lbs</div></div>
+                  {bodyWeights.length > 1 && <div><span style={{ fontSize: 9, color: "#444" }}>Change</span><div style={{ fontSize: 16, fontWeight: 700, color: bodyWeights[0].weight >= bodyWeights[bodyWeights.length - 1].weight ? "#4ade80" : "#ef4444" }}>{bodyWeights[0].weight >= bodyWeights[bodyWeights.length - 1].weight ? "+" : ""}{(bodyWeights[0].weight - bodyWeights[bodyWeights.length - 1].weight).toFixed(1)} lbs</div></div>}
+                </div>}
               </div>
-            ) : (
-              <>
-                <select value={progExercise} onChange={(e) => setProgExercise(e.target.value)} style={{ ...inputStyle, marginBottom: 16, cursor: "pointer" }}>
-                  {loggedExercises.map((id) => {
-                    const ex = EXERCISES.find((e) => e.id === id);
-                    return <option key={id} value={id}>{ex ? ex.name : id}</option>;
-                  })}
-                </select>
-
-                {/* Est 1RM Chart */}
-                <div style={{ ...card, marginBottom: 12 }}>
-                  <div style={{ fontSize: 14, fontWeight: 700, marginBottom: 4 }}>Estimated 1RM</div>
-                  <div style={{ fontSize: 11, color: "#666", marginBottom: 12 }}>Strength progression over time</div>
-                  {getProgress(progExercise).length > 1 ? (
-                    <ResponsiveContainer width="100%" height={200}>
-                      <AreaChart data={getProgress(progExercise)}>
-                        <defs>
-                          <linearGradient id="g1rm" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="5%" stopColor={accent} stopOpacity={0.3} />
-                            <stop offset="95%" stopColor={accent} stopOpacity={0} />
-                          </linearGradient>
-                        </defs>
-                        <CartesianGrid strokeDasharray="3 3" stroke="#222" />
-                        <XAxis dataKey="date" tick={{ fill: "#666", fontSize: 11 }} stroke="#333" />
-                        <YAxis tick={{ fill: "#666", fontSize: 11 }} stroke="#333" unit=" lbs" />
-                        <Tooltip contentStyle={{ background: "#1a1a1a", border: "1px solid #333", borderRadius: 8, fontSize: 13 }} />
-                        <Area type="monotone" dataKey="est1rm" stroke={accent} strokeWidth={2} fill="url(#g1rm)" dot={{ fill: accent, r: 4 }} name="Est 1RM" />
-                      </AreaChart>
-                    </ResponsiveContainer>
-                  ) : (
-                    <div style={{ textAlign: "center", padding: 20, color: "#555", fontSize: 13 }}>Need 2+ sessions to show chart</div>
-                  )}
-                </div>
-
-                {/* Volume Chart */}
-                <div style={card}>
-                  <div style={{ fontSize: 14, fontWeight: 700, marginBottom: 4 }}>Volume (lbs)</div>
-                  <div style={{ fontSize: 11, color: "#666", marginBottom: 12 }}>Total weight moved per session</div>
-                  {getProgress(progExercise).length > 1 ? (
-                    <ResponsiveContainer width="100%" height={200}>
-                      <BarChart data={getProgress(progExercise)}>
-                        <CartesianGrid strokeDasharray="3 3" stroke="#222" />
-                        <XAxis dataKey="date" tick={{ fill: "#666", fontSize: 11 }} stroke="#333" />
-                        <YAxis tick={{ fill: "#666", fontSize: 11 }} stroke="#333" />
-                        <Tooltip contentStyle={{ background: "#1a1a1a", border: "1px solid #333", borderRadius: 8, fontSize: 13 }} />
-                        <Bar dataKey="volume" fill={accent} radius={[4, 4, 0, 0]} name="Volume" />
-                      </BarChart>
-                    </ResponsiveContainer>
-                  ) : (
-                    <div style={{ textAlign: "center", padding: 20, color: "#555", fontSize: 13 }}>Need 2+ sessions to show chart</div>
-                  )}
-                </div>
-              </>
-            )}
+              {bwData.length > 1 ? <div style={card}><div style={{ fontSize: 12, fontWeight: 700, marginBottom: 8 }}>Weight over time</div><ResponsiveContainer width="100%" height={170}><AreaChart data={bwData}><defs><linearGradient id="gbw" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor="#4ade80" stopOpacity={0.3} /><stop offset="95%" stopColor="#4ade80" stopOpacity={0} /></linearGradient></defs><CartesianGrid strokeDasharray="3 3" stroke="#1a1a1a" /><XAxis dataKey="date" tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" /><YAxis domain={["dataMin - 2", "dataMax + 2"]} tick={{ fill: "#444", fontSize: 9 }} stroke="#1a1a1a" unit=" lbs" /><Tooltip contentStyle={{ background: "#1a1a1a", border: "1px solid #2a2a2a", borderRadius: 8, fontSize: 11 }} /><Area type="monotone" dataKey="weight" stroke="#4ade80" strokeWidth={2} fill="url(#gbw)" dot={{ fill: "#4ade80", r: 3 }} name="Weight" /></AreaChart></ResponsiveContainer></div>
+              : <div style={{ ...card, textAlign: "center", padding: 28, color: "#444" }}><Scale size={24} style={{ marginBottom: 8, opacity: 0.4 }} /><div style={{ fontSize: 12 }}>Log a few times to see the chart.</div><div style={{ fontSize: 10, color: "#333", marginTop: 3 }}>Same time every day. Morning, after bathroom, before food.</div></div>}
+            </>}
           </div>
         )}
 
-        {/* ═══ PRs TAB ═══════════════════════════════════════════ */}
+        {/* PRs */}
         {tab === "prs" && (
           <div>
-            <div style={{ fontSize: 20, fontWeight: 800, marginBottom: 4 }}>Personal Records</div>
-            <div style={{ fontSize: 13, color: "#666", marginBottom: 16 }}>Your all-time bests</div>
-            {getPRs().length === 0 ? (
-              <div style={{ ...card, textAlign: "center", padding: 40, color: "#555" }}>
-                <Trophy size={32} style={{ marginBottom: 12, opacity: 0.4 }} />
-                <div>No PRs yet. Time to set some records.</div>
-                <button onClick={loadSample} style={{ ...btnGhost, margin: "16px auto 0", fontSize: 12 }}>Load sample data</button>
+            <div style={{ fontSize: 17, fontWeight: 800, marginBottom: 2 }}>Personal Records</div>
+            <div style={{ fontSize: 11, color: "#555", marginBottom: 12 }}>Your all-time bests. Keep breaking them.</div>
+            {getPRsList().length === 0 ? <div style={{ ...card, textAlign: "center", padding: 32, color: "#444" }}><Trophy size={26} style={{ marginBottom: 8, opacity: 0.4 }} /><div>No PRs yet. Go set some.</div></div> : <div style={{ display: "grid", gap: 5 }}>{getPRsList().map((pr, i) => (
+              <div key={pr.exerciseId} style={{ ...card, display: "flex", alignItems: "center", gap: 8 }}>
+                <div style={{ width: 32, height: 32, borderRadius: 7, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 12, flexShrink: 0, background: i === 0 ? "#fbbf24" : i === 1 ? "#94a3b8" : i === 2 ? "#cd7f32" : "#1a1a1a", color: i < 3 ? "#000" : "#444" }}>{i < 3 ? <Award size={15} /> : i + 1}</div>
+                <div style={{ flex: 1, minWidth: 0 }}><div style={{ fontWeight: 700, fontSize: 12, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{pr.exerciseName}</div><div style={{ fontSize: 9, color: "#444" }}>{fmtDate(pr.date)}</div></div>
+                <div style={{ textAlign: "right", flexShrink: 0 }}><div style={{ fontWeight: 800, fontSize: 15, color: A }}>{pr.est1rm} <span style={{ fontSize: 9, color: "#555", fontWeight: 500 }}>lbs</span></div><div style={{ fontSize: 9, color: "#444" }}>{pr.weight} x {pr.reps}</div></div>
               </div>
-            ) : (
-              <div style={{ display: "grid", gap: 10 }}>
-                {getPRs().map((pr, i) => (
-                  <div key={pr.exerciseId} style={{ ...card, display: "flex", alignItems: "center", gap: 12 }}>
-                    <div style={{ width: 40, height: 40, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 16,
-                      background: i === 0 ? "#fbbf24" : i === 1 ? "#94a3b8" : i === 2 ? "#cd7f32" : "#222",
-                      color: i < 3 ? "#000" : "#666" }}>
-                      {i < 3 ? <Award size={20} /> : i + 1}
-                    </div>
-                    <div style={{ flex: 1 }}>
-                      <div style={{ fontWeight: 700, fontSize: 14 }}>{pr.exerciseName}</div>
-                      <div style={{ fontSize: 12, color: "#666" }}>{fmtDate(pr.date)}</div>
-                    </div>
-                    <div style={{ textAlign: "right" }}>
-                      <div style={{ fontWeight: 800, fontSize: 18, color: accent }}>{pr.est1rm} <span style={{ fontSize: 12, color: "#888", fontWeight: 500 }}>lbs</span></div>
-                      <div style={{ fontSize: 11, color: "#666" }}>{pr.weight} × {pr.reps}</div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
+            ))}</div>}
           </div>
         )}
 
-        {/* ═══ EXERCISES TAB ═════════════════════════════════════ */}
+        {/* EXERCISES */}
         {tab === "exercises" && (
           <div>
-            <div style={{ fontSize: 20, fontWeight: 800, marginBottom: 4 }}>Exercise Database</div>
-            <div style={{ fontSize: 13, color: "#666", marginBottom: 16 }}>Hardgainer essentials — compounds first</div>
-            <div style={{ position: "relative", marginBottom: 12 }}>
-              <Search size={14} style={{ position: "absolute", left: 10, top: 11, color: "#555" }} />
-              <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search exercises or muscles..." style={{ ...inputStyle, paddingLeft: 32 }} />
-            </div>
-            <div style={{ display: "flex", gap: 6, marginBottom: 16, flexWrap: "wrap" }}>
-              {CATEGORIES.map((c) => (
-                <button key={c} onClick={() => setCatFilter(c)}
-                  style={{ padding: "6px 14px", borderRadius: 20, border: "none", cursor: "pointer", fontSize: 12, fontWeight: 600,
-                    background: catFilter === c ? accent : "#1a1a1a", color: catFilter === c ? "#000" : "#888" }}>
-                  {c}
-                </button>
-              ))}
-            </div>
-            <div style={{ display: "grid", gap: 8 }}>
-              {filtered.map((ex) => (
-                <div key={ex.id} style={card}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-                    <div>
-                      <div style={{ fontWeight: 700, fontSize: 15, marginBottom: 2 }}>{ex.name}</div>
-                      <div style={{ display: "flex", gap: 6, marginBottom: 6 }}>
-                        <span style={badge(accent)}>{ex.category}</span>
-                      </div>
-                      <div style={{ fontSize: 12, color: "#888", marginBottom: 4 }}><strong style={{ color: "#aaa" }}>Muscles:</strong> {ex.muscles}</div>
-                      <div style={{ fontSize: 12, color: "#666", fontStyle: "italic" }}>{ex.tips}</div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <div style={{ fontSize: 17, fontWeight: 800, marginBottom: 2 }}>Exercise Library</div>
+            <div style={{ fontSize: 11, color: "#555", marginBottom: 12 }}>Compounds first. This is what actually builds mass.</div>
+            <div style={{ position: "relative", marginBottom: 7 }}><Search size={12} style={{ position: "absolute", left: 9, top: 9, color: "#444" }} /><input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search exercises or muscles..." style={{ ...inp, paddingLeft: 28, fontSize: 12 }} /></div>
+            <div style={{ display: "flex", gap: 4, marginBottom: 10, flexWrap: "wrap" }}>{CATEGORIES.map(c => <button key={c} onClick={() => setCatFilter(c)} style={{ padding: "5px 11px", borderRadius: 14, border: "none", cursor: "pointer", fontSize: 10, fontWeight: 600, background: catFilter === c ? A : "#1a1a1a", color: catFilter === c ? "#000" : "#666" }}>{c}</button>)}</div>
+            <div style={{ display: "grid", gap: 5 }}>{filtered.map(ex => (
+              <div key={ex.id} style={card}><div style={{ fontWeight: 700, fontSize: 13, marginBottom: 3 }}>{ex.name}</div><div style={{ display: "flex", gap: 4, marginBottom: 4 }}><span style={badge(A)}>{ex.category}</span></div><div style={{ fontSize: 10, color: "#777", marginBottom: 2 }}><strong style={{ color: "#999" }}>Muscles:</strong> {ex.muscles}</div><div style={{ fontSize: 10, color: "#444", fontStyle: "italic" }}>{ex.tips}</div></div>
+            ))}</div>
+            <div style={{ textAlign: "center", marginTop: 16, padding: 10, color: "#222", fontSize: 9 }}>Built by <a href={CONFIG.instagram} target="_blank" rel="noopener" style={{ color: "#333", textDecoration: "none" }}>@gunnercfit</a></div>
           </div>
         )}
       </div>
 
-      {/* ─── Tab Bar ────────────────────────────────────────── */}
-      <div style={{ position: "fixed", bottom: 0, left: 0, right: 0, background: "#0d0d0d", borderTop: "1px solid #1a1a1a", display: "flex", justifyContent: "space-around", padding: "8px 0 12px", backdropFilter: "blur(20px)" }}>
-        {tabs.map((t) => (
-          <button key={t.id} onClick={() => setTab(t.id)}
-            style={{ background: "none", border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "center", gap: 3, color: tab === t.id ? accent : "#555", transition: "color 0.2s" }}>
-            {t.icon}
-            <span style={{ fontSize: 10, fontWeight: 600 }}>{t.label}</span>
-          </button>
-        ))}
+      {/* Tab Bar */}
+      <div style={{ position: "fixed", bottom: 0, left: 0, right: 0, background: "rgba(10,10,10,0.95)", borderTop: "1px solid #151515", display: "flex", justifyContent: "space-around", padding: "6px 0 max(8px, env(safe-area-inset-bottom))", backdropFilter: "blur(20px)", WebkitBackdropFilter: "blur(20px)", zIndex: 50 }}>
+        {tabs.map(t => <button key={t.id} onClick={() => { setTab(t.id); setShowExPicker(false); setShowTemplates(false); setSelectedTemplate(null); setSearch(""); setCatFilter("All"); }}
+          style={{ background: "none", border: "none", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "center", gap: 1, color: tab === t.id ? A : "#333", transition: "color 0.15s", padding: "2px 6px" }}>{t.icon}<span style={{ fontSize: 8, fontWeight: 600 }}>{t.l}</span></button>)}
       </div>
     </div>
   );
